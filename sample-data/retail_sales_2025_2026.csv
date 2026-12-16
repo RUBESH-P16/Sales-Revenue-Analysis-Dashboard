@@ -1,0 +1,961 @@
+order_id,order_date,product,category,region,channel,segment,sales_rep,quantity,unit_price,discount_pct,revenue,cost,profit
+ORD-10818,2025-01-01,Apex Pro Workstation,Hardware & Devices,North America,Marketplace,Enterprise,Self-Serve,3,1899,0,5697,3787.82,1909.18
+ORD-10226,2025-01-03,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,5,480,0,2400,498.82,1901.18
+ORD-10282,2025-01-03,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Consumer,Self-Serve,1,149,0,149,69.7,79.3
+ORD-10291,2025-01-04,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,1,749,11,666.61,481.23,185.38
+ORD-10713,2025-01-04,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,Consumer,Liam O’Connor,5,1440,0,7200,1320.7,5879.3
+ORD-10014,2025-01-05,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Online Store,SMB,Self-Serve,3,1440,0,4320,747.68,3572.32
+ORD-10108,2025-01-05,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Mid-Market,Self-Serve,4,149,19,482.76,267.1,215.66
+ORD-10844,2025-01-05,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Direct Sales,Enterprise,Priya Nair,1,1299,14,1117.14,912.44,204.7
+ORD-10415,2025-01-06,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,2,2400,0,4800,1571.42,3228.58
+ORD-10909,2025-01-06,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,749,0,2247,1354.21,892.79
+ORD-10188,2025-01-12,Security Audit Add-on,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,3,950,0,2850,818.41,2031.59
+ORD-10645,2025-01-12,ErgoDock USB-C Hub,Accessories,North America,Partner Network,SMB,Priya Nair,7,149,0,1043,476.12,566.88
+ORD-10236,2025-01-13,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,SMB,Elena Rostova,8,279,0,2232,1094.42,1137.58
+ORD-10259,2025-01-13,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Enterprise,Self-Serve,4,890,13,3097.2,513.74,2583.46
+ORD-10283,2025-01-14,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,950,0,1900,553.49,1346.51
+ORD-10286,2025-01-14,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,2,1650,0,3300,1285.36,2014.64
+ORD-10131,2025-01-15,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Consumer,Self-Serve,3,1899,0,5697,3642.46,2054.54
+ORD-10530,2025-01-16,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,1,1299,0,1299,926.76,372.24
+ORD-10162,2025-01-17,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Priya Nair,2,749,0,1498,940,558
+ORD-10233,2025-01-17,Acoustic ANC Headset,Accessories,North America,Online Store,Consumer,Self-Serve,4,279,0,1116,537.68,578.32
+ORD-10382,2025-01-18,Security Audit Add-on,Enterprise Services,Europe,Online Store,Mid-Market,Self-Serve,3,950,0,2850,802.65,2047.35
+ORD-10219,2025-01-19,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Mid-Market,Priya Nair,1,749,0,749,469.1,279.9
+ORD-10861,2025-01-22,ErgoDock USB-C Hub,Accessories,North America,Online Store,Enterprise,Self-Serve,6,149,12,786.72,417.27,369.45
+ORD-10510,2025-01-23,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Priya Nair,9,279,13,2184.57,1207.06,977.51
+ORD-10111,2025-01-24,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Partner Network,Enterprise,Liam O’Connor,1,480,0,480,97.89,382.11
+ORD-10534,2025-01-25,Acoustic ANC Headset,Accessories,North America,Online Store,SMB,Self-Serve,6,279,0,1674,819.42,854.58
+ORD-10144,2025-01-26,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,SMB,Marcus Vance,7,189,0,1323,651.62,671.38
+ORD-10384,2025-01-26,Security Audit Add-on,Enterprise Services,Latin America,Online Store,SMB,Self-Serve,3,950,0,2850,824.26,2025.74
+ORD-10542,2025-01-26,Security Audit Add-on,Enterprise Services,North America,Online Store,Mid-Market,Self-Serve,2,950,0,1900,562.28,1337.72
+ORD-10877,2025-01-26,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Partner Network,Mid-Market,Liam O’Connor,3,1440,15,3672,752.96,2919.04
+ORD-10173,2025-01-27,Acoustic ANC Headset,Accessories,Europe,Online Store,Mid-Market,Self-Serve,3,279,8,770.04,411.79,358.25
+ORD-10557,2025-01-27,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Mid-Market,Liam O’Connor,3,1299,0,3897,2790.86,1106.14
+ORD-10696,2025-01-27,ErgoDock USB-C Hub,Accessories,North America,Online Store,SMB,Self-Serve,1,149,0,149,69.1,79.9
+ORD-10276,2025-01-29,Acoustic ANC Headset,Accessories,North America,Online Store,Mid-Market,Self-Serve,2,279,11,496.62,268.19,228.43
+ORD-10284,2025-01-29,DataFlow Analytics Pro,Cloud & SaaS,North America,Partner Network,Enterprise,Priya Nair,6,890,0,5340,828.31,4511.69
+ORD-10378,2025-01-30,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,2,1899,0,3798,2594.75,1203.25
+ORD-10451,2025-01-31,Security Audit Add-on,Enterprise Services,Latin America,Marketplace,SMB,Self-Serve,2,950,17,1577,547.41,1029.59
+ORD-10794,2025-01-31,Acoustic ANC Headset,Accessories,Europe,Online Store,Consumer,Self-Serve,1,279,0,279,138.79,140.21
+ORD-10164,2025-02-01,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Consumer,Self-Serve,11,189,7,1933.47,1019.24,914.23
+ORD-10647,2025-02-01,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,SMB,Carlos Rivera,1,480,0,480,92.69,387.31
+ORD-10632,2025-02-02,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Mid-Market,Self-Serve,11,189,0,2079,1074.87,1004.13
+ORD-10228,2025-02-03,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,SMB,Self-Serve,3,480,13,1252.8,281.3,971.5
+ORD-10718,2025-02-03,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Consumer,Liam O’Connor,1,2400,0,2400,759.22,1640.78
+ORD-10760,2025-02-04,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Mid-Market,Self-Serve,7,189,0,1323,654.19,668.81
+ORD-10855,2025-02-04,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Partner Network,SMB,Carlos Rivera,4,1440,0,5760,1058.13,4701.87
+ORD-10908,2025-02-07,Onboarding & Migration Pack,Enterprise Services,Latin America,Direct Sales,Consumer,Elena Rostova,5,1650,0,8250,3226.21,5023.79
+ORD-10427,2025-02-08,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Enterprise,Elena Rostova,2,2400,0,4800,1533.05,3266.95
+ORD-10568,2025-02-08,Acoustic ANC Headset,Accessories,Europe,Marketplace,SMB,Self-Serve,2,279,0,558,273.56,284.44
+ORD-10066,2025-02-10,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Consumer,Marcus Vance,2,950,9,1729,571.32,1157.68
+ORD-10728,2025-02-10,KeyChronos Mechanical Pro,Accessories,Europe,Partner Network,Mid-Market,Maya Lin,8,189,9,1375.92,756.73,619.19
+ORD-10911,2025-02-10,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Carlos Rivera,5,1899,0,9495,6115.35,3379.65
+ORD-10582,2025-02-11,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,4,189,0,756,396.46,359.54
+ORD-10125,2025-02-12,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,3,2400,0,7200,2229.75,4970.25
+ORD-10192,2025-02-15,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Enterprise,Maya Lin,1,1650,0,1650,621.41,1028.59
+ORD-10448,2025-02-16,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Enterprise,Maya Lin,1,1299,15,1104.15,906.72,197.43
+ORD-10703,2025-02-19,KeyChronos Mechanical Pro,Accessories,Europe,Marketplace,SMB,Self-Serve,6,189,0,1134,562.47,571.53
+ORD-10237,2025-02-20,Enterprise SLA Gold,Enterprise Services,Latin America,Online Store,Mid-Market,Self-Serve,3,2400,0,7200,2342.57,4857.43
+ORD-10948,2025-02-22,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,SMB,Self-Serve,2,1650,0,3300,1288.64,2011.36
+ORD-10043,2025-02-23,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,1,2400,0,2400,778.86,1621.14
+ORD-10185,2025-02-23,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Enterprise,Liam O’Connor,1,950,9,864.5,279.85,584.65
+ORD-10397,2025-02-23,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Marketplace,SMB,Self-Serve,2,2400,0,4800,1516.57,3283.43
+ORD-10701,2025-02-23,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,Mid-Market,Elena Rostova,1,480,6,451.2,92.79,358.41
+ORD-10883,2025-02-23,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Consumer,Marcus Vance,2,1299,14,2234.28,1732.15,502.13
+ORD-10762,2025-02-24,Onboarding & Migration Pack,Enterprise Services,Europe,Marketplace,Consumer,Self-Serve,2,1650,0,3300,1276.03,2023.97
+ORD-10812,2025-02-25,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,SMB,Self-Serve,5,890,0,4450,655.07,3794.93
+ORD-10475,2025-02-26,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Enterprise,Carlos Rivera,5,2400,0,12000,3977.4,8022.6
+ORD-10370,2025-02-27,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,SMB,Maya Lin,1,2400,15,2040,777.65,1262.35
+ORD-10464,2025-02-28,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Marketplace,SMB,Self-Serve,5,890,0,4450,643.29,3806.71
+ORD-10082,2025-03-01,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Mid-Market,Elena Rostova,2,950,0,1900,544,1356
+ORD-10403,2025-03-02,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,SMB,Self-Serve,1,1650,0,1650,617.6,1032.4
+ORD-10629,2025-03-02,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Consumer,Self-Serve,3,1899,0,5697,3648.96,2048.04
+ORD-10323,2025-03-05,Onboarding & Migration Pack,Enterprise Services,North America,Partner Network,Consumer,Liam O’Connor,2,1650,0,3300,1295.91,2004.09
+ORD-10588,2025-03-05,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,2,1299,0,2598,1809.97,788.03
+ORD-10780,2025-03-05,ErgoDock USB-C Hub,Accessories,Latin America,Online Store,SMB,Self-Serve,7,149,0,1043,489.82,553.18
+ORD-10002,2025-03-07,KeyChronos Mechanical Pro,Accessories,North America,Marketplace,SMB,Self-Serve,9,189,15,1445.85,866.92,578.93
+ORD-10056,2025-03-08,DataFlow Analytics Pro,Cloud & SaaS,Europe,Marketplace,SMB,Self-Serve,3,890,18,2189.4,396.47,1792.93
+ORD-10478,2025-03-09,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Online Store,Enterprise,Self-Serve,3,749,0,2247,1432.28,814.72
+ORD-10851,2025-03-09,Security Audit Add-on,Enterprise Services,Asia Pacific,Partner Network,Mid-Market,Maya Lin,2,950,0,1900,568.54,1331.46
+ORD-10858,2025-03-09,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Mid-Market,Elena Rostova,9,189,0,1701,876.54,824.46
+ORD-10072,2025-03-10,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Consumer,Marcus Vance,3,189,0,567,278.27,288.73
+ORD-10587,2025-03-11,Acoustic ANC Headset,Accessories,North America,Direct Sales,Mid-Market,Maya Lin,3,279,0,837,415.39,421.61
+ORD-10257,2025-03-12,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Priya Nair,1,1899,15,1614.15,1293.51,320.64
+ORD-10829,2025-03-12,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,1650,0,3300,1266.84,2033.16
+ORD-10639,2025-03-13,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Consumer,Liam O’Connor,1,749,15,636.65,470.77,165.88
+ORD-10499,2025-03-14,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Consumer,Self-Serve,6,149,0,894,408.14,485.86
+ORD-10872,2025-03-15,Security Audit Add-on,Enterprise Services,North America,Partner Network,Mid-Market,Liam O’Connor,3,950,0,2850,828.87,2021.13
+ORD-10898,2025-03-17,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,1,749,0,749,456.32,292.68
+ORD-10631,2025-03-19,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Direct Sales,Enterprise,Maya Lin,1,1650,10,1485,610.44,874.56
+ORD-10657,2025-03-20,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Enterprise,Elena Rostova,1,749,0,749,479.24,269.76
+ORD-10036,2025-03-22,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Mid-Market,Marcus Vance,1,480,0,480,98.51,381.49
+ORD-10438,2025-03-23,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,5,1299,9,5910.45,4492.04,1418.41
+ORD-10544,2025-03-23,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Consumer,Liam O’Connor,1,1899,0,1899,1229.72,669.28
+ORD-10170,2025-03-24,ErgoDock USB-C Hub,Accessories,North America,Partner Network,Consumer,Marcus Vance,9,149,17,1113.03,604.87,508.16
+ORD-10572,2025-03-25,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Online Store,Consumer,Self-Serve,2,890,18,1459.6,257.66,1201.94
+ORD-10434,2025-03-26,"Nova Ultrabook 14""",Hardware & Devices,North America,Partner Network,Mid-Market,Liam O’Connor,2,1299,0,2598,1749.97,848.03
+ORD-10075,2025-03-28,Acoustic ANC Headset,Accessories,North America,Direct Sales,Mid-Market,Maya Lin,1,279,0,279,129.94,149.06
+ORD-10759,2025-03-28,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,4,890,12,3132.8,540.73,2592.07
+ORD-10486,2025-03-29,"Nova Ultrabook 14""",Hardware & Devices,North America,Marketplace,SMB,Self-Serve,3,1299,0,3897,2625.87,1271.13
+ORD-10550,2025-03-29,Acoustic ANC Headset,Accessories,Europe,Partner Network,Enterprise,Priya Nair,6,279,8,1540.08,782.08,758
+ORD-10651,2025-03-30,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Partner Network,Enterprise,Liam O’Connor,2,1440,0,2880,500.24,2379.76
+ORD-10033,2025-03-31,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Consumer,Self-Serve,1,1650,8,1518,614.01,903.99
+ORD-10275,2025-03-31,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Marcus Vance,1,749,0,749,477.09,271.91
+ORD-10005,2025-04-01,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,1,1299,0,1299,930.06,368.94
+ORD-10096,2025-04-01,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,SMB,Marcus Vance,1,1899,0,1899,1209.5,689.5
+ORD-10784,2025-04-01,Acoustic ANC Headset,Accessories,North America,Partner Network,Enterprise,Carlos Rivera,7,279,0,1953,959.4,993.6
+ORD-10163,2025-04-02,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,1,1650,0,1650,617.04,1032.96
+ORD-10599,2025-04-02,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,Enterprise,Liam O’Connor,8,189,0,1512,783.47,728.53
+ORD-10946,2025-04-04,Acoustic ANC Headset,Accessories,North America,Partner Network,SMB,Priya Nair,2,279,0,558,265.81,292.19
+ORD-10528,2025-04-05,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Enterprise,Self-Serve,2,1650,18,2706,1280.8,1425.2
+ORD-10637,2025-04-05,Enterprise SLA Gold,Enterprise Services,Europe,Online Store,Mid-Market,Self-Serve,3,2400,12,6336,2361.92,3974.08
+ORD-10081,2025-04-07,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,SMB,Priya Nair,2,2400,0,4800,1596.2,3203.8
+ORD-10088,2025-04-07,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,SMB,Self-Serve,3,1650,18,4059,1838.01,2220.99
+ORD-10211,2025-04-08,Enterprise SLA Gold,Enterprise Services,Latin America,Online Store,SMB,Self-Serve,2,2400,0,4800,1513.18,3286.82
+ORD-10389,2025-04-09,Acoustic ANC Headset,Accessories,North America,Online Store,Consumer,Self-Serve,5,279,0,1395,651.39,743.61
+ORD-10506,2025-04-09,Security Audit Add-on,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,3,950,0,2850,829.21,2020.79
+ORD-10954,2025-04-09,Enterprise SLA Gold,Enterprise Services,Europe,Online Store,Enterprise,Self-Serve,5,2400,0,12000,3716.15,8283.85
+ORD-10054,2025-04-10,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,SMB,Liam O’Connor,1,1899,0,1899,1225.49,673.51
+ORD-10793,2025-04-12,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Consumer,Carlos Rivera,2,2400,0,4800,1560.8,3239.2
+ORD-10875,2025-04-13,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,Enterprise,Maya Lin,3,1899,0,5697,3830.1,1866.9
+ORD-10180,2025-04-17,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Consumer,Maya Lin,8,890,0,7120,1025.73,6094.27
+ORD-10311,2025-04-17,Security Audit Add-on,Enterprise Services,Europe,Partner Network,Consumer,Priya Nair,2,950,0,1900,556,1344
+ORD-10128,2025-04-20,Acoustic ANC Headset,Accessories,Europe,Online Store,Enterprise,Self-Serve,2,279,0,558,258.63,299.37
+ORD-10273,2025-04-20,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Enterprise,Self-Serve,3,1650,0,4950,1911.07,3038.93
+ORD-10301,2025-04-20,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,Consumer,Maya Lin,3,1440,17,3585.6,800.03,2785.57
+ORD-10799,2025-04-22,Enterprise SLA Gold,Enterprise Services,North America,Marketplace,Mid-Market,Self-Serve,3,2400,14,6192,2350.31,3841.69
+ORD-10529,2025-04-24,KeyChronos Mechanical Pro,Accessories,North America,Online Store,SMB,Self-Serve,3,189,6,532.98,280.02,252.96
+ORD-10691,2025-04-24,Security Audit Add-on,Enterprise Services,North America,Partner Network,Enterprise,Priya Nair,3,950,9,2593.5,808.83,1784.67
+ORD-10160,2025-04-25,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,2,1299,0,2598,1734.06,863.94
+ORD-10554,2025-04-25,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,1,1650,6,1551,616.53,934.47
+ORD-10477,2025-04-26,ErgoDock USB-C Hub,Accessories,Asia Pacific,Partner Network,Mid-Market,Priya Nair,5,149,16,625.8,347.11,278.69
+ORD-10676,2025-04-29,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Online Store,Enterprise,Self-Serve,3,890,0,2670,407.31,2262.69
+ORD-10756,2025-04-29,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Partner Network,Enterprise,Liam O’Connor,3,749,0,2247,1372.06,874.94
+ORD-10913,2025-04-29,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Direct Sales,SMB,Carlos Rivera,6,1440,0,8640,1558.03,7081.97
+ORD-10863,2025-05-01,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,Consumer,Elena Rostova,3,1299,0,3897,2632.7,1264.3
+ORD-10035,2025-05-02,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,Consumer,Priya Nair,1,749,19,606.69,466.34,140.35
+ORD-10158,2025-05-02,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Liam O’Connor,2,749,0,1498,919.86,578.14
+ORD-10874,2025-05-03,KeyChronos Mechanical Pro,Accessories,Latin America,Partner Network,SMB,Carlos Rivera,2,189,15,321.3,195.18,126.12
+ORD-10626,2025-05-04,Acoustic ANC Headset,Accessories,Europe,Direct Sales,SMB,Elena Rostova,2,279,13,485.46,260.41,225.05
+ORD-10749,2025-05-04,Onboarding & Migration Pack,Enterprise Services,Europe,Partner Network,SMB,Maya Lin,2,1650,0,3300,1256.94,2043.06
+ORD-10706,2025-05-06,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,SMB,Self-Serve,3,1899,6,5355.18,3610.78,1744.4
+ORD-10003,2025-05-07,Security Audit Add-on,Enterprise Services,Europe,Marketplace,Consumer,Self-Serve,3,950,0,2850,815.7,2034.3
+ORD-10115,2025-05-07,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Mid-Market,Carlos Rivera,6,149,7,831.42,417.08,414.34
+ORD-10289,2025-05-08,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,3,480,0,1440,279.32,1160.68
+ORD-10095,2025-05-09,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,1,1299,13,1130.13,893.24,236.89
+ORD-10146,2025-05-09,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Consumer,Self-Serve,7,189,6,1243.62,688.15,555.47
+ORD-10612,2025-05-09,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Marketplace,Mid-Market,Self-Serve,1,890,0,890,133.97,756.03
+ORD-10406,2025-05-10,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,2,1299,0,2598,1727.41,870.59
+ORD-10436,2025-05-10,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Consumer,Elena Rostova,8,279,13,1941.84,1109.2,832.64
+ORD-10024,2025-05-12,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,SMB,Carlos Rivera,2,480,0,960,185.58,774.42
+ORD-10046,2025-05-12,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,SMB,Priya Nair,2,890,16,1495.2,263.03,1232.17
+ORD-10823,2025-05-12,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,SMB,Marcus Vance,3,189,0,567,286.27,280.73
+ORD-10063,2025-05-13,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Enterprise,Maya Lin,11,149,17,1360.37,726.62,633.75
+ORD-10914,2025-05-13,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Consumer,Maya Lin,3,2400,0,7200,2274.7,4925.3
+ORD-10107,2025-05-14,Acoustic ANC Headset,Accessories,North America,Partner Network,Enterprise,Liam O’Connor,6,279,0,1674,785.23,888.77
+ORD-10103,2025-05-15,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,Consumer,Self-Serve,3,749,0,2247,1348.12,898.88
+ORD-10850,2025-05-15,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Marketplace,Enterprise,Self-Serve,1,749,11,666.61,458.75,207.86
+ORD-10511,2025-05-16,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,Enterprise,Self-Serve,3,749,0,2247,1444.07,802.93
+ORD-10217,2025-05-18,ErgoDock USB-C Hub,Accessories,Asia Pacific,Online Store,SMB,Self-Serve,2,149,10,268.2,133.19,135.01
+ORD-10040,2025-05-19,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,SMB,Maya Lin,3,2400,9,6552,2394.66,4157.34
+ORD-10717,2025-05-19,ErgoDock USB-C Hub,Accessories,Europe,Marketplace,Consumer,Self-Serve,7,149,0,1043,471.18,571.82
+ORD-10929,2025-05-19,Security Audit Add-on,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,3,950,0,2850,857.94,1992.06
+ORD-10906,2025-05-20,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Partner Network,Enterprise,Liam O’Connor,2,1650,0,3300,1247.45,2052.55
+ORD-10309,2025-05-21,Apex Pro Workstation,Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,1899,0,5697,3673.94,2023.06
+ORD-10924,2025-05-21,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,SMB,Self-Serve,3,749,0,2247,1387.34,859.66
+ORD-10856,2025-05-22,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,SMB,Elena Rostova,3,749,15,1909.95,1426.49,483.46
+ORD-10136,2025-05-23,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Mid-Market,Priya Nair,2,149,0,298,141.86,156.14
+ORD-10230,2025-05-23,Security Audit Add-on,Enterprise Services,Europe,Partner Network,Mid-Market,Maya Lin,3,950,0,2850,857.56,1992.44
+ORD-10407,2025-05-23,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Consumer,Elena Rostova,1,480,7,446.4,92.55,353.85
+ORD-10447,2025-05-23,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Mid-Market,Carlos Rivera,2,2400,0,4800,1504.68,3295.32
+ORD-10055,2025-05-24,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Consumer,Marcus Vance,3,279,0,837,406.21,430.79
+ORD-10129,2025-05-25,Apex Pro Workstation,Hardware & Devices,North America,Marketplace,Consumer,Self-Serve,5,1899,0,9495,6063.06,3431.94
+ORD-10730,2025-05-25,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,2,279,0,558,269.86,288.14
+ORD-10935,2025-05-26,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,Consumer,Self-Serve,2,1899,0,3798,2560.43,1237.57
+ORD-10277,2025-05-27,DataFlow Analytics Pro,Cloud & SaaS,North America,Partner Network,SMB,Priya Nair,5,890,0,4450,680.69,3769.31
+ORD-10351,2025-05-27,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Enterprise,Liam O’Connor,2,950,0,1900,568.6,1331.4
+ORD-10430,2025-05-27,DataFlow Analytics Pro,Cloud & SaaS,North America,Partner Network,Consumer,Marcus Vance,2,890,0,1780,262.77,1517.23
+ORD-10790,2025-05-29,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Direct Sales,SMB,Marcus Vance,1,1650,19,1336.5,640.55,695.95
+ORD-10880,2025-05-29,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,Mid-Market,Maya Lin,3,2400,0,7200,2221.5,4978.5
+ORD-10950,2025-05-30,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,2,480,0,960,196.7,763.3
+ORD-10030,2025-05-31,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,3,1650,11,4405.5,1924.72,2480.78
+ORD-10252,2025-05-31,VaultSync Team Plan,Cloud & SaaS,Europe,Direct Sales,Consumer,Liam O’Connor,8,480,0,3840,780.63,3059.37
+ORD-10463,2025-06-01,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Marketplace,Enterprise,Self-Serve,5,1440,0,7200,1319.33,5880.67
+ORD-10218,2025-06-03,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,1,1299,9,1182.09,908.85,273.24
+ORD-10329,2025-06-04,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Consumer,Marcus Vance,6,890,0,5340,817.16,4522.84
+ORD-10334,2025-06-05,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,Enterprise,Priya Nair,3,1899,0,5697,3691.22,2005.78
+ORD-10366,2025-06-05,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,5,749,0,3745,2390.49,1354.51
+ORD-10680,2025-06-05,"Nova Ultrabook 14""",Hardware & Devices,Europe,Marketplace,Consumer,Self-Serve,2,1299,0,2598,1730.57,867.43
+ORD-10783,2025-06-06,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Online Store,Enterprise,Self-Serve,1,1440,0,1440,254.64,1185.36
+ORD-10418,2025-06-07,Security Audit Add-on,Enterprise Services,North America,Marketplace,Enterprise,Self-Serve,3,950,6,2679,816.7,1862.3
+ORD-10741,2025-06-07,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Consumer,Elena Rostova,2,2400,16,4032,1576.82,2455.18
+ORD-10663,2025-06-08,Security Audit Add-on,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,1,950,0,950,270.42,679.58
+ORD-10766,2025-06-08,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,2,1899,0,3798,2548.08,1249.92
+ORD-10044,2025-06-10,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Online Store,Consumer,Self-Serve,3,749,0,2247,1425.01,821.99
+ORD-10628,2025-06-10,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,Consumer,Self-Serve,6,1440,0,8640,1538.28,7101.72
+ORD-10317,2025-06-11,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Direct Sales,SMB,Carlos Rivera,2,1650,0,3300,1255.35,2044.65
+ORD-10298,2025-06-13,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Mid-Market,Self-Serve,2,1650,0,3300,1266.05,2033.95
+ORD-10356,2025-06-13,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Enterprise,Marcus Vance,3,1899,0,5697,3648.9,2048.1
+ORD-10087,2025-06-14,KeyChronos Mechanical Pro,Accessories,North America,Online Store,SMB,Self-Serve,6,189,0,1134,577.01,556.99
+ORD-10408,2025-06-14,ErgoDock USB-C Hub,Accessories,North America,Online Store,SMB,Self-Serve,6,149,14,768.84,409.27,359.57
+ORD-10727,2025-06-14,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Consumer,Carlos Rivera,1,950,0,950,267.6,682.4
+ORD-10563,2025-06-15,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,2,2400,0,4800,1487.83,3312.17
+ORD-10047,2025-06-18,Apex Pro Workstation,Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,1899,0,5697,3676.8,2020.2
+ORD-10099,2025-06-18,ErgoDock USB-C Hub,Accessories,Latin America,Direct Sales,SMB,Carlos Rivera,8,149,0,1192,529.12,662.88
+ORD-10566,2025-06-18,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,3,1299,5,3702.15,2583.93,1118.22
+ORD-10621,2025-06-18,Acoustic ANC Headset,Accessories,North America,Partner Network,SMB,Marcus Vance,6,279,8,1540.08,784.54,755.54
+ORD-10179,2025-06-19,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Consumer,Marcus Vance,1,149,8,137.08,68.5,68.58
+ORD-10904,2025-06-19,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Partner Network,Enterprise,Priya Nair,3,1440,0,4320,777.93,3542.07
+ORD-10244,2025-06-20,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,SMB,Marcus Vance,3,2400,18,5904,2360.35,3543.65
+ORD-10386,2025-06-20,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,2,1650,8,3036,1266.52,1769.48
+ORD-10435,2025-06-21,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Online Store,Enterprise,Self-Serve,3,890,0,2670,407.78,2262.22
+ORD-10443,2025-06-21,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,Mid-Market,Carlos Rivera,3,749,14,1932.42,1445.71,486.71
+ORD-10295,2025-06-22,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Marketplace,Enterprise,Self-Serve,5,1440,11,6408,1311.8,5096.2
+ORD-10504,2025-06-22,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,Enterprise,Priya Nair,3,149,0,447,206.23,240.77
+ORD-10725,2025-06-22,KeyChronos Mechanical Pro,Accessories,North America,Marketplace,Enterprise,Self-Serve,3,189,0,567,279.61,287.39
+ORD-10471,2025-06-24,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Consumer,Marcus Vance,3,480,6,1353.6,283.39,1070.21
+ORD-10514,2025-06-25,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Enterprise,Carlos Rivera,1,189,0,189,93.16,95.84
+ORD-10754,2025-06-25,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Consumer,Elena Rostova,5,1650,16,6930,3018.75,3911.25
+ORD-10130,2025-06-26,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Enterprise,Priya Nair,5,1299,0,6495,4402.51,2092.49
+ORD-10617,2025-06-26,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Mid-Market,Carlos Rivera,3,1299,0,3897,2632.56,1264.44
+ORD-10630,2025-06-26,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,5,1299,0,6495,4445.67,2049.33
+ORD-10755,2025-06-27,Security Audit Add-on,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,3,950,0,2850,855.12,1994.88
+ORD-10321,2025-06-28,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,2,480,0,960,189.55,770.45
+ORD-10476,2025-06-28,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,2,890,0,1780,261.08,1518.92
+ORD-10890,2025-06-28,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Marketplace,Enterprise,Self-Serve,3,2400,0,7200,2227.01,4972.99
+ORD-10560,2025-06-30,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,2,2400,0,4800,1557.2,3242.8
+ORD-10897,2025-07-01,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,Consumer,Carlos Rivera,5,1440,0,7200,1270.25,5929.75
+ORD-10606,2025-07-03,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,3,1299,6,3663.18,2649.72,1013.46
+ORD-10135,2025-07-04,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Enterprise,Carlos Rivera,2,1650,7,3069,1226.5,1842.5
+ORD-10869,2025-07-04,ErgoDock USB-C Hub,Accessories,Europe,Partner Network,Enterprise,Priya Nair,7,149,0,1043,492.11,550.89
+ORD-10889,2025-07-04,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Partner Network,Enterprise,Priya Nair,3,749,14,1932.42,1432.93,499.49
+ORD-10943,2025-07-08,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Enterprise,Marcus Vance,2,480,0,960,198.93,761.07
+ORD-10522,2025-07-09,Apex Pro Workstation,Hardware & Devices,North America,Partner Network,SMB,Marcus Vance,3,1899,0,5697,3707.53,1989.47
+ORD-10738,2025-07-09,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,Mid-Market,Priya Nair,2,2400,0,4800,1496.19,3303.81
+ORD-10764,2025-07-09,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,SMB,Self-Serve,1,1650,0,1650,641.3,1008.7
+ORD-10409,2025-07-10,ErgoDock USB-C Hub,Accessories,North America,Marketplace,SMB,Self-Serve,6,149,0,894,413.1,480.9
+ORD-10503,2025-07-10,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1899,0,3798,2421.05,1376.95
+ORD-10748,2025-07-12,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,3,1440,0,4320,750.29,3569.71
+ORD-10324,2025-07-13,ErgoDock USB-C Hub,Accessories,Latin America,Direct Sales,Consumer,Carlos Rivera,4,149,0,596,281.94,314.06
+ORD-10167,2025-07-14,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Partner Network,Enterprise,Elena Rostova,4,1440,0,5760,1010.56,4749.44
+ORD-10508,2025-07-14,Enterprise SLA Gold,Enterprise Services,Latin America,Partner Network,Enterprise,Priya Nair,5,2400,0,12000,3701.96,8298.04
+ORD-10636,2025-07-14,Security Audit Add-on,Enterprise Services,North America,Direct Sales,SMB,Carlos Rivera,3,950,0,2850,847.22,2002.78
+ORD-10941,2025-07-14,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,1,2400,13,2088,785.6,1302.4
+ORD-10441,2025-07-16,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Mid-Market,Carlos Rivera,1,2400,8,2208,769.1,1438.9
+ORD-10229,2025-07-17,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Consumer,Liam O’Connor,1,749,0,749,481.82,267.18
+ORD-10267,2025-07-17,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Enterprise,Elena Rostova,1,1650,0,1650,630.66,1019.34
+ORD-10368,2025-07-18,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,1,1299,6,1221.06,870.7,350.36
+ORD-10711,2025-07-20,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,3,279,0,837,408.68,428.32
+ORD-10734,2025-07-20,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Enterprise,Marcus Vance,3,1650,0,4950,1861.6,3088.4
+ORD-10896,2025-07-20,KeyChronos Mechanical Pro,Accessories,Latin America,Direct Sales,Mid-Market,Liam O’Connor,7,189,0,1323,684.18,638.82
+ORD-10350,2025-07-21,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,Enterprise,Priya Nair,3,1299,8,3585.24,2606.5,978.74
+ORD-10662,2025-07-22,Acoustic ANC Headset,Accessories,Latin America,Marketplace,Mid-Market,Self-Serve,4,279,0,1116,527.08,588.92
+ORD-10294,2025-07-23,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Mid-Market,Priya Nair,3,1650,19,4009.5,1873.9,2135.6
+ORD-10422,2025-07-23,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Online Store,SMB,Self-Serve,4,1440,0,5760,1034.94,4725.06
+ORD-10704,2025-07-23,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Online Store,SMB,Self-Serve,2,890,0,1780,268.35,1511.65
+ORD-10742,2025-07-23,Acoustic ANC Headset,Accessories,North America,Direct Sales,Mid-Market,Priya Nair,2,279,0,558,258.05,299.95
+ORD-10279,2025-07-24,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,Enterprise,Marcus Vance,1,279,0,279,130.92,148.08
+ORD-10423,2025-07-24,DataFlow Analytics Pro,Cloud & SaaS,Europe,Direct Sales,Mid-Market,Marcus Vance,5,890,11,3960.5,645.46,3315.04
+ORD-10456,2025-07-24,Apex Pro Workstation,Hardware & Devices,North America,Partner Network,Enterprise,Maya Lin,2,1899,9,3456.18,2554.64,901.54
+ORD-10520,2025-07-24,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,4,480,0,1920,372.34,1547.66
+ORD-10567,2025-07-25,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,3,749,0,2247,1422.39,824.61
+ORD-10019,2025-07-26,ErgoDock USB-C Hub,Accessories,Europe,Partner Network,Enterprise,Maya Lin,1,149,0,149,70.77,78.23
+ORD-10232,2025-07-27,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Marketplace,Mid-Market,Self-Serve,1,1899,0,1899,1281.12,617.88
+ORD-10958,2025-07-28,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,Consumer,Self-Serve,2,1299,0,2598,1838.76,759.24
+ORD-10352,2025-07-29,Acoustic ANC Headset,Accessories,North America,Direct Sales,Consumer,Marcus Vance,3,279,15,711.45,403.58,307.87
+ORD-10788,2025-07-30,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Online Store,Consumer,Self-Serve,8,480,0,3840,758.01,3081.99
+ORD-10873,2025-07-30,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Marketplace,Enterprise,Self-Serve,2,1899,11,3380.22,2521.2,859.02
+ORD-10265,2025-08-01,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Elena Rostova,2,1899,0,3798,2441.03,1356.97
+ORD-10460,2025-08-01,Enterprise SLA Gold,Enterprise Services,Europe,Direct Sales,Mid-Market,Elena Rostova,2,2400,0,4800,1583.57,3216.43
+ORD-10489,2025-08-01,"Nova Ultrabook 14""",Hardware & Devices,North America,Marketplace,Consumer,Self-Serve,3,1299,18,3195.54,2776.63,418.91
+ORD-10658,2025-08-01,ErgoDock USB-C Hub,Accessories,North America,Online Store,SMB,Self-Serve,3,149,0,447,210.28,236.72
+ORD-10492,2025-08-02,KeyChronos Mechanical Pro,Accessories,Latin America,Online Store,Mid-Market,Self-Serve,6,189,0,1134,568.08,565.92
+ORD-10535,2025-08-02,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,5,1440,0,7200,1249.21,5950.79
+ORD-10864,2025-08-03,Onboarding & Migration Pack,Enterprise Services,Europe,Partner Network,Mid-Market,Carlos Rivera,1,1650,0,1650,636.92,1013.08
+ORD-10150,2025-08-04,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,Enterprise,Elena Rostova,3,1899,0,5697,3814.81,1882.19
+ORD-10512,2025-08-04,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,890,10,1602,263.75,1338.25
+ORD-10862,2025-08-04,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Consumer,Maya Lin,2,1650,0,3300,1206.16,2093.84
+ORD-10097,2025-08-06,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Consumer,Priya Nair,1,1899,14,1633.14,1292.66,340.48
+ORD-10912,2025-08-06,Acoustic ANC Headset,Accessories,North America,Direct Sales,Mid-Market,Liam O’Connor,8,279,16,1874.88,1088.49,786.39
+ORD-10899,2025-08-08,ErgoDock USB-C Hub,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,3,149,0,447,213.02,233.98
+ORD-10519,2025-08-09,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Consumer,Self-Serve,12,149,0,1788,834.64,953.36
+ORD-10079,2025-08-10,Acoustic ANC Headset,Accessories,North America,Online Store,SMB,Self-Serve,2,279,8,513.36,276.67,236.69
+ORD-10238,2025-08-10,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Enterprise,Elena Rostova,1,149,8,137.08,67.96,69.12
+ORD-10733,2025-08-11,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Partner Network,Mid-Market,Maya Lin,5,189,0,945,487.95,457.05
+ORD-10860,2025-08-11,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Marcus Vance,3,749,0,2247,1419.7,827.3
+ORD-10932,2025-08-11,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Mid-Market,Marcus Vance,5,279,0,1395,676.27,718.73
+ORD-10576,2025-08-13,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,Enterprise,Elena Rostova,1,1440,11,1281.6,250.04,1031.56
+ORD-10745,2025-08-13,ErgoDock USB-C Hub,Accessories,North America,Online Store,Consumer,Self-Serve,5,149,16,625.8,351.64,274.16
+ORD-10222,2025-08-14,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,1,749,14,644.14,472.69,171.45
+ORD-10695,2025-08-14,Acoustic ANC Headset,Accessories,North America,Partner Network,Consumer,Marcus Vance,6,279,0,1674,771.65,902.35
+ORD-10686,2025-08-15,ErgoDock USB-C Hub,Accessories,Latin America,Partner Network,Consumer,Elena Rostova,3,149,18,366.54,203.76,162.78
+ORD-10782,2025-08-16,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Partner Network,Enterprise,Liam O’Connor,4,1440,0,5760,1048.42,4711.58
+ORD-10830,2025-08-16,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,SMB,Marcus Vance,1,1299,0,1299,918.68,380.32
+ORD-10052,2025-08-17,ErgoDock USB-C Hub,Accessories,Latin America,Direct Sales,Enterprise,Carlos Rivera,5,149,0,745,337.8,407.2
+ORD-10116,2025-08-17,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,3,1440,7,4017.6,799.89,3217.71
+ORD-10165,2025-08-18,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Mid-Market,Marcus Vance,6,279,0,1674,828.7,845.3
+ORD-10490,2025-08-18,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,5,950,0,4750,1417.38,3332.62
+ORD-10777,2025-08-18,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,5,2400,0,12000,3822.19,8177.81
+ORD-10085,2025-08-20,Acoustic ANC Headset,Accessories,North America,Marketplace,Consumer,Self-Serve,3,279,0,837,398.12,438.88
+ORD-10627,2025-08-24,ErgoDock USB-C Hub,Accessories,North America,Online Store,Enterprise,Self-Serve,4,149,0,596,271.05,324.95
+ORD-10949,2025-08-24,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Consumer,Liam O’Connor,1,1299,7,1208.07,898.57,309.5
+ORD-10532,2025-08-25,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Direct Sales,SMB,Marcus Vance,1,1299,6,1221.06,900.2,320.86
+ORD-10575,2025-08-25,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Consumer,Marcus Vance,6,149,0,894,398.78,495.22
+ORD-10083,2025-08-26,VaultSync Team Plan,Cloud & SaaS,Europe,Partner Network,Consumer,Elena Rostova,6,480,0,2880,574.02,2305.98
+ORD-10159,2025-08-26,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,SMB,Self-Serve,1,890,0,890,135.09,754.91
+ORD-10004,2025-08-27,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,2,950,0,1900,555.57,1344.43
+ORD-10668,2025-08-27,VaultSync Team Plan,Cloud & SaaS,Europe,Direct Sales,Mid-Market,Maya Lin,1,480,0,480,97.05,382.95
+ORD-10482,2025-08-28,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Consumer,Carlos Rivera,3,189,17,470.61,285.05,185.56
+ORD-10187,2025-08-29,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Mid-Market,Self-Serve,4,149,0,596,279.98,316.02
+ORD-10714,2025-08-29,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Carlos Rivera,2,1899,0,3798,2499.85,1298.15
+ORD-10923,2025-08-29,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Priya Nair,1,749,0,749,452.38,296.62
+ORD-10461,2025-08-30,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Partner Network,SMB,Elena Rostova,2,1899,0,3798,2498.97,1299.03
+ORD-10770,2025-08-30,Acoustic ANC Headset,Accessories,Europe,Marketplace,Enterprise,Self-Serve,9,279,0,2511,1222.27,1288.73
+ORD-10936,2025-09-02,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Mid-Market,Self-Serve,5,189,0,945,496.22,448.78
+ORD-10118,2025-09-03,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Partner Network,Consumer,Carlos Rivera,11,189,0,2079,1028.78,1050.22
+ORD-10154,2025-09-03,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,SMB,Self-Serve,3,1899,0,5697,3813.7,1883.3
+ORD-10375,2025-09-04,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Online Store,Enterprise,Self-Serve,5,1440,0,7200,1277.62,5922.38
+ORD-10772,2025-09-04,Enterprise SLA Gold,Enterprise Services,Europe,Partner Network,Enterprise,Carlos Rivera,2,2400,0,4800,1515.34,3284.66
+ORD-10775,2025-09-04,KeyChronos Mechanical Pro,Accessories,Latin America,Online Store,Mid-Market,Self-Serve,1,189,11,168.21,93.65,74.56
+ORD-10268,2025-09-06,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Elena Rostova,1,1899,0,1899,1252.18,646.82
+ORD-10316,2025-09-07,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,Consumer,Elena Rostova,5,189,0,945,477.11,467.89
+ORD-10774,2025-09-07,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Enterprise,Self-Serve,4,890,16,2990.4,529.75,2460.65
+ORD-10266,2025-09-09,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Marketplace,Mid-Market,Self-Serve,2,749,0,1498,959.74,538.26
+ORD-10338,2025-09-09,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,749,0,1498,948.03,549.97
+ORD-10281,2025-09-15,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,5,480,14,2064,479.47,1584.53
+ORD-10600,2025-09-15,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Marcus Vance,2,1299,0,2598,1858.18,739.82
+ORD-10614,2025-09-15,Acoustic ANC Headset,Accessories,Europe,Direct Sales,Consumer,Maya Lin,3,279,0,837,405.82,431.18
+ORD-10805,2025-09-15,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,4,1440,0,5760,1026.42,4733.58
+ORD-10307,2025-09-16,Security Audit Add-on,Enterprise Services,North America,Online Store,Consumer,Self-Serve,1,950,0,950,268.79,681.21
+ORD-10025,2025-09-17,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Consumer,Self-Serve,3,189,17,470.61,294.52,176.09
+ORD-10325,2025-09-17,Acoustic ANC Headset,Accessories,Europe,Marketplace,SMB,Self-Serve,6,279,0,1674,822.09,851.91
+ORD-10336,2025-09-17,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Mid-Market,Elena Rostova,1,149,0,149,66.2,82.8
+ORD-10359,2025-09-17,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Enterprise,Elena Rostova,4,480,18,1574.4,378.89,1195.51
+ORD-10947,2025-09-18,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Partner Network,SMB,Elena Rostova,3,1299,0,3897,2651.72,1245.28
+ORD-10343,2025-09-20,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,5,1899,0,9495,6226.17,3268.83
+ORD-10558,2025-09-20,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,5,189,12,831.6,474.57,357.03
+ORD-10274,2025-09-21,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Partner Network,Consumer,Priya Nair,4,1440,6,5414.4,1062.29,4352.11
+ORD-10802,2025-09-21,DataFlow Analytics Pro,Cloud & SaaS,Europe,Direct Sales,Consumer,Liam O’Connor,4,890,0,3560,550.19,3009.81
+ORD-10399,2025-09-22,VaultSync Team Plan,Cloud & SaaS,Europe,Direct Sales,Enterprise,Maya Lin,3,480,19,1166.4,280.94,885.46
+ORD-10693,2025-09-22,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,SMB,Carlos Rivera,4,189,0,756,389.55,366.45
+ORD-10634,2025-09-23,Security Audit Add-on,Enterprise Services,Europe,Partner Network,Mid-Market,Liam O’Connor,2,950,0,1900,538.72,1361.28
+ORD-10952,2025-09-26,"Nova Ultrabook 14""",Hardware & Devices,North America,Partner Network,SMB,Liam O’Connor,2,1299,0,2598,1781.73,816.27
+ORD-10255,2025-09-27,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,3,890,0,2670,403.59,2266.41
+ORD-10401,2025-09-28,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,2,890,0,1780,270.58,1509.42
+ORD-10789,2025-09-28,ErgoDock USB-C Hub,Accessories,North America,Partner Network,Enterprise,Priya Nair,12,149,16,1501.92,833.15,668.77
+ORD-10525,2025-09-29,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Mid-Market,Marcus Vance,11,189,12,1829.52,1097.25,732.27
+ORD-10059,2025-09-30,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,Consumer,Carlos Rivera,1,279,0,279,134.51,144.49
+ORD-10248,2025-09-30,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Enterprise,Self-Serve,5,189,0,945,481.24,463.76
+ORD-10555,2025-10-01,Security Audit Add-on,Enterprise Services,Europe,Online Store,Enterprise,Self-Serve,1,950,0,950,275.43,674.57
+ORD-10838,2025-10-01,Security Audit Add-on,Enterprise Services,North America,Marketplace,SMB,Self-Serve,3,950,0,2850,844.35,2005.65
+ORD-10479,2025-10-02,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Consumer,Maya Lin,2,1650,0,3300,1290.77,2009.23
+ORD-10354,2025-10-04,DataFlow Analytics Pro,Cloud & SaaS,North America,Marketplace,SMB,Self-Serve,8,890,0,7120,1045.05,6074.95
+ORD-10411,2025-10-04,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,SMB,Marcus Vance,5,189,0,945,472.53,472.47
+ORD-10106,2025-10-07,Security Audit Add-on,Enterprise Services,Asia Pacific,Partner Network,Consumer,Maya Lin,3,950,7,2650.5,847.94,1802.56
+ORD-10174,2025-10-09,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,2,1899,0,3798,2504.47,1293.53
+ORD-10360,2025-10-10,Acoustic ANC Headset,Accessories,Latin America,Online Store,Enterprise,Self-Serve,2,279,12,491.04,273.52,217.52
+ORD-10810,2025-10-10,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Enterprise,Carlos Rivera,5,890,16,3738,644.82,3093.18
+ORD-10243,2025-10-12,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,2,1299,0,2598,1728.34,869.66
+ORD-10615,2025-10-12,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,3,480,0,1440,287,1153
+ORD-10757,2025-10-12,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Partner Network,SMB,Liam O’Connor,5,749,0,3745,2243.79,1501.21
+ORD-10205,2025-10-13,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Marketplace,Enterprise,Self-Serve,5,1440,18,5904,1271.95,4632.05
+ORD-10391,2025-10-13,Security Audit Add-on,Enterprise Services,Latin America,Direct Sales,Mid-Market,Liam O’Connor,2,950,0,1900,552.32,1347.68
+ORD-10337,2025-10-14,Acoustic ANC Headset,Accessories,Europe,Online Store,SMB,Self-Serve,6,279,0,1674,802.77,871.23
+ORD-10769,2025-10-14,"Nova Ultrabook 14""",Hardware & Devices,Europe,Marketplace,SMB,Self-Serve,2,1299,5,2468.1,1815.33,652.77
+ORD-10776,2025-10-14,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,Consumer,Carlos Rivera,1,1440,0,1440,251.09,1188.91
+ORD-10086,2025-10-17,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,1,1650,8,1518,615.47,902.53
+ORD-10377,2025-10-18,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Online Store,Enterprise,Self-Serve,1,1440,0,1440,263.25,1176.75
+ORD-10067,2025-10-20,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,Mid-Market,Elena Rostova,2,1899,0,3798,2477.47,1320.53
+ORD-10792,2025-10-21,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Consumer,Marcus Vance,5,950,0,4750,1357.41,3392.59
+ORD-10959,2025-10-21,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,SMB,Maya Lin,3,890,13,2322.9,397.46,1925.44
+ORD-10207,2025-10-22,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,Mid-Market,Maya Lin,2,2400,0,4800,1507.59,3292.41
+ORD-10602,2025-10-23,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Enterprise,Marcus Vance,5,950,0,4750,1422.01,3327.99
+ORD-10041,2025-10-25,ErgoDock USB-C Hub,Accessories,Latin America,Online Store,SMB,Self-Serve,8,149,0,1192,543.59,648.41
+ORD-10109,2025-10-25,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,3,749,0,2247,1428.28,818.72
+ORD-10120,2025-10-25,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,Enterprise,Priya Nair,3,1440,11,3844.8,787.64,3057.16
+ORD-10264,2025-10-25,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Partner Network,SMB,Liam O’Connor,6,1440,0,8640,1568.89,7071.11
+ORD-10815,2025-10-25,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,Enterprise,Marcus Vance,3,480,0,1440,287.21,1152.79
+ORD-10820,2025-10-25,DataFlow Analytics Pro,Cloud & SaaS,Europe,Marketplace,Enterprise,Self-Serve,6,890,0,5340,792.14,4547.86
+ORD-10690,2025-10-26,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Consumer,Carlos Rivera,2,890,0,1780,274.29,1505.71
+ORD-10845,2025-10-27,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,2,189,19,306.18,193.91,112.27
+ORD-10347,2025-10-28,Enterprise SLA Gold,Enterprise Services,Latin America,Direct Sales,Mid-Market,Maya Lin,3,2400,0,7200,2334.27,4865.73
+ORD-10027,2025-10-29,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Mid-Market,Elena Rostova,5,1650,0,8250,3026.85,5223.15
+ORD-10176,2025-10-29,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Partner Network,Mid-Market,Carlos Rivera,3,890,10,2403,401.07,2001.93
+ORD-10234,2025-10-29,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,SMB,Maya Lin,3,149,14,384.42,199.7,184.72
+ORD-10752,2025-10-29,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Marketplace,Mid-Market,Self-Serve,3,480,0,1440,292.8,1147.2
+ORD-10355,2025-10-30,Onboarding & Migration Pack,Enterprise Services,North America,Partner Network,Mid-Market,Elena Rostova,3,1650,0,4950,1925.02,3024.98
+ORD-10870,2025-10-30,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Direct Sales,Mid-Market,Priya Nair,6,1440,16,7257.6,1524.78,5732.82
+ORD-10071,2025-10-31,DataFlow Analytics Pro,Cloud & SaaS,Europe,Partner Network,Mid-Market,Priya Nair,5,890,0,4450,641.11,3808.89
+ORD-10683,2025-10-31,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Enterprise,Elena Rostova,1,890,0,890,135.11,754.89
+ORD-10280,2025-11-01,Security Audit Add-on,Enterprise Services,Europe,Marketplace,Mid-Market,Self-Serve,1,950,17,788.5,278.61,509.89
+ORD-10853,2025-11-03,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Enterprise,Priya Nair,2,749,0,1498,949.85,548.15
+ORD-10074,2025-11-05,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Mid-Market,Maya Lin,2,1650,0,3300,1229.21,2070.79
+ORD-10541,2025-11-06,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Partner Network,Consumer,Liam O’Connor,3,2400,0,7200,2303.99,4896.01
+ORD-10145,2025-11-08,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,Mid-Market,Marcus Vance,3,189,16,476.28,294.67,181.61
+ORD-10747,2025-11-08,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Mid-Market,Self-Serve,7,189,0,1323,664.07,658.93
+ORD-10290,2025-11-09,ErgoDock USB-C Hub,Accessories,Asia Pacific,Partner Network,Enterprise,Liam O’Connor,9,149,0,1341,601.49,739.51
+ORD-10446,2025-11-09,Acoustic ANC Headset,Accessories,Europe,Marketplace,SMB,Self-Serve,5,279,17,1157.85,660.5,497.35
+ORD-10882,2025-11-09,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Carlos Rivera,1,1899,9,1728.09,1250.62,477.47
+ORD-10709,2025-11-10,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,SMB,Liam O’Connor,3,749,10,2022.3,1408.54,613.76
+ORD-10811,2025-11-10,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Enterprise,Self-Serve,3,950,17,2365.5,825.82,1539.68
+ORD-10459,2025-11-11,Acoustic ANC Headset,Accessories,North America,Partner Network,Enterprise,Priya Nair,6,279,8,1540.08,774.39,765.69
+ORD-10785,2025-11-11,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,Consumer,Self-Serve,1,1899,0,1899,1287.29,611.71
+ORD-10736,2025-11-12,ErgoDock USB-C Hub,Accessories,Latin America,Direct Sales,Consumer,Priya Nair,6,149,0,894,399.75,494.25
+ORD-10240,2025-11-13,VaultSync Team Plan,Cloud & SaaS,Latin America,Marketplace,Mid-Market,Self-Serve,3,480,0,1440,291.58,1148.42
+ORD-10306,2025-11-13,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Enterprise,Marcus Vance,3,2400,7,6696,2217.56,4478.44
+ORD-10442,2025-11-14,Security Audit Add-on,Enterprise Services,Europe,Partner Network,SMB,Liam O’Connor,1,950,12,836,267.95,568.05
+ORD-10561,2025-11-15,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Partner Network,Enterprise,Liam O’Connor,2,1299,0,2598,1783.79,814.21
+ORD-10322,2025-11-16,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Mid-Market,Elena Rostova,12,149,0,1788,839,949
+ORD-10570,2025-11-16,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Direct Sales,Mid-Market,Liam O’Connor,1,1299,0,1299,872.29,426.71
+ORD-10613,2025-11-16,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Mid-Market,Self-Serve,6,189,0,1134,557.31,576.69
+ORD-10801,2025-11-17,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,2,1650,0,3300,1265.93,2034.07
+ORD-10090,2025-11-19,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Online Store,SMB,Self-Serve,2,890,6,1673.2,274.64,1398.56
+ORD-10246,2025-11-19,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Partner Network,SMB,Carlos Rivera,3,749,13,1954.89,1448.72,506.17
+ORD-10607,2025-11-19,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Enterprise,Marcus Vance,5,480,11,2136,490.91,1645.09
+ORD-10452,2025-11-21,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,SMB,Self-Serve,1,1650,0,1650,638.76,1011.24
+ORD-10069,2025-11-22,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,2,1650,0,3300,1271.27,2028.73
+ORD-10181,2025-11-22,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,SMB,Self-Serve,11,189,0,2079,1042.62,1036.38
+ORD-10565,2025-11-22,Apex Pro Workstation,Hardware & Devices,North America,Partner Network,Enterprise,Liam O’Connor,2,1899,0,3798,2425.07,1372.93
+ORD-10616,2025-11-22,Acoustic ANC Headset,Accessories,Europe,Partner Network,SMB,Maya Lin,8,279,0,2232,1074.6,1157.4
+ORD-10907,2025-11-22,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Consumer,Self-Serve,1,1299,0,1299,924.41,374.59
+ORD-10619,2025-11-23,Acoustic ANC Headset,Accessories,North America,Marketplace,Mid-Market,Self-Serve,8,279,0,2232,1046.85,1185.15
+ORD-10675,2025-11-23,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,Mid-Market,Liam O’Connor,1,189,0,189,97.94,91.06
+ORD-10712,2025-11-25,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Online Store,Enterprise,Self-Serve,5,1299,11,5780.55,4322.87,1457.68
+ORD-10361,2025-11-26,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,3,480,0,1440,287.19,1152.81
+ORD-10376,2025-11-27,KeyChronos Mechanical Pro,Accessories,Latin America,Online Store,Enterprise,Self-Serve,2,189,0,378,200.05,177.95
+ORD-10225,2025-11-28,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Enterprise,Self-Serve,3,189,0,567,284.45,282.55
+ORD-10497,2025-11-28,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Mid-Market,Self-Serve,3,1650,6,4653,1903.54,2749.46
+ORD-10178,2025-11-30,KeyChronos Mechanical Pro,Accessories,Latin America,Direct Sales,Enterprise,Carlos Rivera,8,189,15,1285.2,798.27,486.93
+ORD-10320,2025-11-30,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Consumer,Elena Rostova,2,749,0,1498,904.51,593.49
+ORD-10538,2025-11-30,ErgoDock USB-C Hub,Accessories,Europe,Marketplace,SMB,Self-Serve,7,149,0,1043,477.16,565.84
+ORD-10750,2025-11-30,"Nova Ultrabook 14""",Hardware & Devices,Europe,Marketplace,Enterprise,Self-Serve,3,1299,0,3897,2773.28,1123.72
+ORD-10112,2025-12-01,Onboarding & Migration Pack,Enterprise Services,Latin America,Direct Sales,Enterprise,Marcus Vance,2,1650,14,2838,1262.25,1575.75
+ORD-10327,2025-12-02,Onboarding & Migration Pack,Enterprise Services,Latin America,Partner Network,SMB,Carlos Rivera,1,1650,0,1650,621.73,1028.27
+ORD-10881,2025-12-02,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,SMB,Maya Lin,2,1299,8,2390.16,1771.78,618.38
+ORD-10609,2025-12-04,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,SMB,Elena Rostova,6,189,0,1134,587.17,546.83
+ORD-10344,2025-12-05,KeyChronos Mechanical Pro,Accessories,Latin America,Online Store,Enterprise,Self-Serve,6,189,0,1134,560.67,573.33
+ORD-10023,2025-12-06,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Enterprise,Maya Lin,3,1650,11,4405.5,1913.15,2492.35
+ORD-10215,2025-12-06,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Consumer,Self-Serve,8,189,0,1512,750.84,761.16
+ORD-10700,2025-12-06,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Mid-Market,Priya Nair,3,1299,0,3897,2683.88,1213.12
+ORD-10363,2025-12-07,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Enterprise,Self-Serve,1,1299,17,1078.17,915.71,162.46
+ORD-10152,2025-12-13,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Partner Network,SMB,Maya Lin,6,189,0,1134,572.08,561.92
+ORD-10902,2025-12-13,ErgoDock USB-C Hub,Accessories,North America,Partner Network,Mid-Market,Liam O’Connor,4,149,0,596,269.78,326.22
+ORD-10833,2025-12-14,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,2,1440,0,2880,526.07,2353.93
+ORD-10028,2025-12-16,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Mid-Market,Priya Nair,3,1299,0,3897,2697.27,1199.73
+ORD-10098,2025-12-17,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,3,2400,0,7200,2374.66,4825.34
+ORD-10191,2025-12-17,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Consumer,Elena Rostova,2,189,0,378,193.9,184.1
+ORD-10392,2025-12-18,Security Audit Add-on,Enterprise Services,Asia Pacific,Direct Sales,Consumer,Maya Lin,2,950,0,1900,552.29,1347.71
+ORD-10073,2025-12-20,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Direct Sales,Consumer,Carlos Rivera,1,1440,7,1339.2,253.49,1085.71
+ORD-10183,2025-12-21,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,Consumer,Self-Serve,1,749,0,749,470.32,278.68
+ORD-10483,2025-12-21,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Online Store,SMB,Self-Serve,4,480,19,1555.2,375.91,1179.29
+ORD-10562,2025-12-21,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,SMB,Carlos Rivera,1,1440,0,1440,265.34,1174.66
+ORD-10400,2025-12-22,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,SMB,Liam O’Connor,5,1299,0,6495,4491.63,2003.37
+ORD-10866,2025-12-22,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Online Store,Consumer,Self-Serve,1,1440,0,1440,264.02,1175.98
+ORD-10058,2025-12-23,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Mid-Market,Maya Lin,3,950,0,2850,801.72,2048.28
+ORD-10049,2025-12-24,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,SMB,Marcus Vance,2,480,0,960,188.52,771.48
+ORD-10485,2025-12-24,ErgoDock USB-C Hub,Accessories,Asia Pacific,Marketplace,Consumer,Self-Serve,8,149,0,1192,562.06,629.94
+ORD-10496,2025-12-24,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,Mid-Market,Marcus Vance,11,189,0,2079,1101.22,977.78
+ORD-10031,2025-12-25,VaultSync Team Plan,Cloud & SaaS,Europe,Partner Network,Consumer,Maya Lin,4,480,0,1920,372.49,1547.51
+ORD-10652,2025-12-25,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Enterprise,Elena Rostova,3,1650,6,4653,1861.14,2791.86
+ORD-10410,2025-12-27,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,SMB,Self-Serve,3,1650,0,4950,1925.86,3024.14
+ORD-10416,2025-12-28,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Online Store,Consumer,Self-Serve,1,1899,0,1899,1261.34,637.66
+ORD-10449,2025-12-29,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,3,1299,0,3897,2645.12,1251.88
+ORD-10526,2025-12-29,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Mid-Market,Maya Lin,3,890,0,2670,413.1,2256.9
+ORD-10689,2025-12-29,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,2,2400,11,4272,1580.5,2691.5
+ORD-10814,2025-12-29,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Partner Network,Mid-Market,Priya Nair,2,1440,0,2880,510.87,2369.13
+ORD-10578,2025-12-30,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Enterprise,Elena Rostova,1,2400,9,2184,780.36,1403.64
+ORD-10933,2025-12-30,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Mid-Market,Carlos Rivera,5,149,13,648.15,354.78,293.37
+ORD-10195,2026-01-02,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1899,0,3798,2471.39,1326.61
+ORD-10603,2026-01-04,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Mid-Market,Liam O’Connor,6,279,0,1674,798.06,875.94
+ORD-10934,2026-01-04,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Maya Lin,1,279,0,279,132.5,146.5
+ORD-10166,2026-01-05,Acoustic ANC Headset,Accessories,Europe,Direct Sales,Enterprise,Marcus Vance,8,279,0,2232,1030.78,1201.22
+ORD-10834,2026-01-05,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Partner Network,Consumer,Elena Rostova,3,1899,0,5697,3833.38,1863.62
+ORD-10847,2026-01-05,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Partner Network,Mid-Market,Carlos Rivera,1,749,0,749,469.74,279.26
+ORD-10299,2026-01-06,Acoustic ANC Headset,Accessories,North America,Online Store,SMB,Self-Serve,5,279,0,1395,660.12,734.88
+ORD-10536,2026-01-07,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Marketplace,SMB,Self-Serve,3,749,15,1909.95,1367.1,542.85
+ORD-10153,2026-01-08,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,SMB,Carlos Rivera,8,189,0,1512,751.91,760.09
+ORD-10204,2026-01-08,Apex Pro Workstation,Hardware & Devices,Europe,Direct Sales,Enterprise,Carlos Rivera,1,1899,0,1899,1205.36,693.64
+ORD-10848,2026-01-08,Security Audit Add-on,Enterprise Services,North America,Partner Network,Mid-Market,Priya Nair,1,950,19,769.5,278.54,490.96
+ORD-10048,2026-01-09,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,2,1650,0,3300,1252.62,2047.38
+ORD-10859,2026-01-09,Acoustic ANC Headset,Accessories,Europe,Online Store,Mid-Market,Self-Serve,11,279,0,3069,1500.75,1568.25
+ORD-10060,2026-01-10,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,2,1299,0,2598,1823.5,774.5
+ORD-10288,2026-01-10,Acoustic ANC Headset,Accessories,Asia Pacific,Direct Sales,Mid-Market,Marcus Vance,4,279,0,1116,550.84,565.16
+ORD-10523,2026-01-12,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Enterprise,Maya Lin,5,2400,18,9840,3928.15,5911.85
+ORD-10656,2026-01-12,Security Audit Add-on,Enterprise Services,Europe,Online Store,Mid-Market,Self-Serve,5,950,14,4085,1335.48,2749.52
+ORD-10894,2026-01-12,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,2,749,11,1333.22,953.88,379.34
+ORD-10474,2026-01-14,Onboarding & Migration Pack,Enterprise Services,Latin America,Marketplace,Mid-Market,Self-Serve,2,1650,0,3300,1226.51,2073.49
+ORD-10006,2026-01-15,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Enterprise,Self-Serve,4,480,0,1920,381.41,1538.59
+ORD-10364,2026-01-16,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,6,1440,0,8640,1589.61,7050.39
+ORD-10110,2026-01-17,Enterprise SLA Gold,Enterprise Services,Latin America,Direct Sales,Enterprise,Liam O’Connor,2,2400,0,4800,1509.74,3290.26
+ORD-10365,2026-01-17,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,2,1299,0,2598,1756.52,841.48
+ORD-10437,2026-01-17,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,Consumer,Elena Rostova,5,480,0,2400,464.7,1935.3
+ORD-10172,2026-01-18,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,SMB,Marcus Vance,2,1899,14,3266.28,2474.63,791.65
+ORD-10574,2026-01-19,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,Enterprise,Self-Serve,3,749,0,2247,1375.57,871.43
+ORD-10101,2026-01-20,Onboarding & Migration Pack,Enterprise Services,Europe,Marketplace,Mid-Market,Self-Serve,2,1650,0,3300,1252.55,2047.45
+ORD-10318,2026-01-21,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,1,950,0,950,266,684
+ORD-10328,2026-01-21,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,3,2400,0,7200,2349.49,4850.51
+ORD-10426,2026-01-22,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,Enterprise,Priya Nair,3,2400,8,6624,2381.05,4242.95
+ORD-10716,2026-01-22,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Enterprise,Marcus Vance,2,749,0,1498,961.75,536.25
+ORD-10022,2026-01-23,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Partner Network,SMB,Marcus Vance,4,1440,0,5760,1040.7,4719.3
+ORD-10623,2026-01-24,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Mid-Market,Liam O’Connor,2,890,0,1780,273.75,1506.25
+ORD-10679,2026-01-25,Security Audit Add-on,Enterprise Services,North America,Marketplace,Consumer,Self-Serve,1,950,0,950,266.91,683.09
+ORD-10548,2026-01-26,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,SMB,Self-Serve,3,279,6,786.78,398.93,387.85
+ORD-10580,2026-01-26,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,Enterprise,Self-Serve,4,1440,6,5414.4,1056.47,4357.93
+ORD-10263,2026-01-27,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,2400,10,4320,1566.45,2753.55
+ORD-10402,2026-01-29,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Marketplace,Consumer,Self-Serve,1,749,8,689.08,450.65,238.43
+ORD-10545,2026-01-29,KeyChronos Mechanical Pro,Accessories,North America,Online Store,SMB,Self-Serve,3,189,0,567,293.57,273.43
+ORD-10346,2026-01-30,Acoustic ANC Headset,Accessories,Europe,Direct Sales,Enterprise,Marcus Vance,2,279,0,558,277.76,280.24
+ORD-10682,2026-02-01,ErgoDock USB-C Hub,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,2,149,7,277.14,142.47,134.67
+ORD-10781,2026-02-01,Acoustic ANC Headset,Accessories,Latin America,Direct Sales,Enterprise,Marcus Vance,9,279,0,2511,1201.5,1309.5
+ORD-10509,2026-02-02,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Mid-Market,Carlos Rivera,4,149,0,596,273.5,322.5
+ORD-10843,2026-02-02,ErgoDock USB-C Hub,Accessories,North America,Partner Network,Mid-Market,Carlos Rivera,4,149,11,530.44,268.02,262.42
+ORD-10001,2026-02-03,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,Mid-Market,Liam O’Connor,1,749,0,749,479.69,269.31
+ORD-10721,2026-02-03,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Priya Nair,2,279,11,496.62,277.01,219.61
+ORD-10827,2026-02-03,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Enterprise,Carlos Rivera,2,950,7,1767,558.71,1208.29
+ORD-10032,2026-02-04,ErgoDock USB-C Hub,Accessories,Europe,Marketplace,Mid-Market,Self-Serve,7,149,16,876.12,488.56,387.56
+ORD-10037,2026-02-06,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,Consumer,Elena Rostova,3,1299,0,3897,2682.05,1214.95
+ORD-10061,2026-02-07,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Enterprise,Self-Serve,3,1650,0,4950,1925.83,3024.17
+ORD-10373,2026-02-07,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Online Store,Enterprise,Self-Serve,6,480,11,2563.2,559.61,2003.59
+ORD-10472,2026-02-07,Onboarding & Migration Pack,Enterprise Services,Europe,Partner Network,Consumer,Priya Nair,3,1650,0,4950,1832.19,3117.81
+ORD-10644,2026-02-07,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,5,480,0,2400,488.43,1911.57
+ORD-10803,2026-02-07,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,SMB,Carlos Rivera,3,2400,0,7200,2279.08,4920.92
+ORD-10493,2026-02-09,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,SMB,Priya Nair,2,1440,0,2880,514.46,2365.54
+ORD-10140,2026-02-10,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,Mid-Market,Carlos Rivera,2,1899,0,3798,2575.81,1222.19
+ORD-10367,2026-02-10,Security Audit Add-on,Enterprise Services,North America,Partner Network,SMB,Carlos Rivera,3,950,0,2850,809.67,2040.33
+ORD-10300,2026-02-11,Apex Pro Workstation,Hardware & Devices,Europe,Partner Network,Mid-Market,Maya Lin,1,1899,0,1899,1213.63,685.37
+ORD-10900,2026-02-11,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Mid-Market,Marcus Vance,3,2400,15,6120,2347.08,3772.92
+ORD-10297,2026-02-12,ErgoDock USB-C Hub,Accessories,Latin America,Direct Sales,Enterprise,Maya Lin,8,149,0,1192,529.69,662.31
+ORD-10692,2026-02-12,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,3,480,10,1296,292.47,1003.53
+ORD-10773,2026-02-13,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,2,279,11,496.62,271.84,224.78
+ORD-10068,2026-02-14,ErgoDock USB-C Hub,Accessories,North America,Online Store,Mid-Market,Self-Serve,12,149,0,1788,827.74,960.26
+ORD-10287,2026-02-14,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Mid-Market,Priya Nair,2,1650,0,3300,1267.63,2032.37
+ORD-10379,2026-02-16,Apex Pro Workstation,Hardware & Devices,Latin America,Partner Network,Consumer,Carlos Rivera,2,1899,0,3798,2408.72,1389.28
+ORD-10050,2026-02-17,Onboarding & Migration Pack,Enterprise Services,Latin America,Direct Sales,Consumer,Liam O’Connor,1,1650,0,1650,617.17,1032.83
+ORD-10516,2026-02-17,VaultSync Team Plan,Cloud & SaaS,Latin America,Direct Sales,Mid-Market,Elena Rostova,1,480,0,480,96.66,383.34
+ORD-10624,2026-02-17,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,SMB,Self-Serve,3,1650,0,4950,1819.37,3130.63
+ORD-10223,2026-02-18,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,6,890,9,4859.4,798.81,4060.59
+ORD-10930,2026-02-18,ErgoDock USB-C Hub,Accessories,North America,Online Store,Enterprise,Self-Serve,5,149,0,745,345.89,399.11
+ORD-10650,2026-02-22,ErgoDock USB-C Hub,Accessories,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,4,149,0,596,282.79,313.21
+ORD-10119,2026-02-25,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,SMB,Self-Serve,2,1440,15,2448,526.19,1921.81
+ORD-10884,2026-02-26,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Mid-Market,Self-Serve,5,189,0,945,495.05,449.95
+ORD-10513,2026-02-28,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,SMB,Carlos Rivera,8,189,0,1512,776.84,735.16
+ORD-10608,2026-02-28,DataFlow Analytics Pro,Cloud & SaaS,Europe,Partner Network,Enterprise,Carlos Rivera,2,890,0,1780,269.21,1510.79
+ORD-10779,2026-02-28,ErgoDock USB-C Hub,Accessories,Europe,Marketplace,Enterprise,Self-Serve,4,149,5,566.2,283.84,282.36
+ORD-10398,2026-03-01,ErgoDock USB-C Hub,Accessories,North America,Online Store,Mid-Market,Self-Serve,7,149,19,844.83,467.28,377.55
+ORD-10507,2026-03-01,Onboarding & Migration Pack,Enterprise Services,Latin America,Direct Sales,Mid-Market,Elena Rostova,3,1650,0,4950,1948.75,3001.25
+ORD-10026,2026-03-02,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Consumer,Carlos Rivera,1,480,0,480,97.19,382.81
+ORD-10596,2026-03-02,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Partner Network,Mid-Market,Liam O’Connor,2,1440,11,2563.2,523.37,2039.83
+ORD-10708,2026-03-02,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,2,1299,17,2156.34,1744.31,412.03
+ORD-10798,2026-03-02,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,2,749,0,1498,927.36,570.64
+ORD-10768,2026-03-03,ErgoDock USB-C Hub,Accessories,Latin America,Online Store,Mid-Market,Self-Serve,3,149,0,447,201.27,245.73
+ORD-10034,2026-03-05,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,Consumer,Self-Serve,1,1299,0,1299,907.09,391.91
+ORD-10705,2026-03-05,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,Consumer,Priya Nair,6,189,0,1134,581.34,552.66
+ORD-10076,2026-03-06,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Enterprise,Self-Serve,3,1650,5,4702.5,1844.06,2858.44
+ORD-10302,2026-03-06,Acoustic ANC Headset,Accessories,North America,Online Store,Enterprise,Self-Serve,6,279,15,1422.9,806.02,616.88
+ORD-10611,2026-03-06,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,4,189,0,756,377.94,378.06
+ORD-10953,2026-03-06,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Consumer,Self-Serve,5,189,11,841.05,483.47,357.58
+ORD-10139,2026-03-07,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,1,1299,18,1065.18,862.69,202.49
+ORD-10440,2026-03-07,Onboarding & Migration Pack,Enterprise Services,North America,Partner Network,Consumer,Liam O’Connor,3,1650,0,4950,1813.15,3136.85
+ORD-10740,2026-03-07,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,3,890,0,2670,408.57,2261.43
+ORD-10597,2026-03-09,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,Enterprise,Priya Nair,2,1440,0,2880,522.01,2357.99
+ORD-10732,2026-03-09,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,8,279,0,2232,1094.56,1137.44
+ORD-10878,2026-03-09,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Consumer,Self-Serve,2,950,0,1900,536.47,1363.53
+ORD-10462,2026-03-11,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Consumer,Liam O’Connor,3,1299,0,3897,2774.68,1122.32
+ORD-10702,2026-03-11,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,SMB,Priya Nair,2,2400,0,4800,1563.59,3236.41
+ORD-10057,2026-03-14,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,SMB,Marcus Vance,1,1899,0,1899,1268.45,630.55
+ORD-10161,2026-03-14,Acoustic ANC Headset,Accessories,Latin America,Direct Sales,SMB,Liam O’Connor,5,279,0,1395,682.48,712.52
+ORD-10445,2026-03-14,KeyChronos Mechanical Pro,Accessories,North America,Direct Sales,Mid-Market,Marcus Vance,2,189,0,378,189.06,188.94
+ORD-10807,2026-03-16,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Direct Sales,Mid-Market,Elena Rostova,1,890,18,729.8,133.29,596.51
+ORD-10221,2026-03-18,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,2,749,6,1408.12,913.41,494.71
+ORD-10156,2026-03-19,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,1,1299,14,1117.14,891.66,225.48
+ORD-10122,2026-03-20,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,Consumer,Carlos Rivera,3,149,11,397.83,199.9,197.93
+ORD-10340,2026-03-20,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Mid-Market,Carlos Rivera,5,480,18,1968,472.5,1495.5
+ORD-10372,2026-03-21,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,SMB,Priya Nair,3,1299,6,3663.18,2597.29,1065.89
+ORD-10854,2026-03-21,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,3,480,0,1440,287.81,1152.19
+ORD-10800,2026-03-23,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Marketplace,Mid-Market,Self-Serve,3,890,0,2670,406.54,2263.46
+ORD-10895,2026-03-23,Security Audit Add-on,Enterprise Services,North America,Partner Network,SMB,Priya Nair,3,950,14,2451,840.02,1610.98
+ORD-10011,2026-03-24,KeyChronos Mechanical Pro,Accessories,North America,Marketplace,Consumer,Self-Serve,7,189,0,1323,672.59,650.41
+ORD-10235,2026-03-24,Acoustic ANC Headset,Accessories,Europe,Online Store,Consumer,Self-Serve,11,279,0,3069,1417.22,1651.78
+ORD-10390,2026-03-24,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,Enterprise,Priya Nair,8,890,19,5767.2,1045.23,4721.97
+ORD-10333,2026-03-27,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Marketplace,Consumer,Self-Serve,3,1440,6,4060.8,798.51,3262.29
+ORD-10960,2026-03-27,"Nova Ultrabook 14""",Hardware & Devices,North America,Partner Network,Enterprise,Liam O’Connor,1,1299,0,1299,877.13,421.87
+ORD-10038,2026-03-28,KeyChronos Mechanical Pro,Accessories,North America,Marketplace,Mid-Market,Self-Serve,9,189,0,1701,857.76,843.24
+ORD-10210,2026-03-28,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,2,480,0,960,189.42,770.58
+ORD-10500,2026-03-28,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,3,1650,0,4950,1894.63,3055.37
+ORD-10828,2026-03-28,Security Audit Add-on,Enterprise Services,North America,Partner Network,Enterprise,Marcus Vance,5,950,15,4037.5,1356.82,2680.68
+ORD-10643,2026-03-29,Acoustic ANC Headset,Accessories,Europe,Online Store,SMB,Self-Serve,2,279,0,558,274.82,283.18
+ORD-10729,2026-03-29,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,SMB,Self-Serve,5,189,0,945,483.02,461.98
+ORD-10817,2026-03-29,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Partner Network,Enterprise,Liam O’Connor,3,1440,0,4320,785.5,3534.5
+ORD-10531,2026-03-30,ErgoDock USB-C Hub,Accessories,North America,Partner Network,SMB,Maya Lin,2,149,17,247.34,133.35,113.99
+ORD-10517,2026-03-31,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,SMB,Maya Lin,5,1440,0,7200,1317.96,5882.04
+ORD-10819,2026-03-31,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1299,0,2598,1824.6,773.4
+ORD-10822,2026-03-31,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Consumer,Self-Serve,2,149,0,298,140,158
+ORD-10224,2026-04-02,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,SMB,Self-Serve,12,189,0,2268,1190.73,1077.27
+ORD-10388,2026-04-03,ErgoDock USB-C Hub,Accessories,Asia Pacific,Marketplace,Mid-Market,Self-Serve,6,149,0,894,395.32,498.68
+ORD-10157,2026-04-04,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Enterprise,Self-Serve,2,1299,0,2598,1747.89,850.11
+ORD-10533,2026-04-05,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,Enterprise,Priya Nair,8,149,0,1192,568.38,623.62
+ORD-10698,2026-04-05,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Liam O’Connor,3,1440,10,3888,748.34,3139.66
+ORD-10424,2026-04-06,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Marketplace,SMB,Self-Serve,5,749,0,3745,2282.53,1462.47
+ORD-10394,2026-04-07,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,SMB,Priya Nair,1,2400,0,2400,797.09,1602.91
+ORD-10444,2026-04-08,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Online Store,Enterprise,Self-Serve,2,1299,0,2598,1746.08,851.92
+ORD-10649,2026-04-08,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Mid-Market,Carlos Rivera,6,480,0,2880,564.58,2315.42
+ORD-10141,2026-04-09,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,3,480,0,1440,297.79,1142.21
+ORD-10707,2026-04-09,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,5,279,0,1395,659.79,735.21
+ORD-10735,2026-04-09,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,Mid-Market,Self-Serve,3,1440,0,4320,761.45,3558.55
+ORD-10450,2026-04-12,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Maya Lin,3,1299,0,3897,2767.74,1129.26
+ORD-10585,2026-04-12,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Online Store,Enterprise,Self-Serve,1,1440,9,1310.4,261.23,1049.17
+ORD-10078,2026-04-13,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Consumer,Marcus Vance,3,950,0,2850,850.83,1999.17
+ORD-10625,2026-04-13,Enterprise SLA Gold,Enterprise Services,Europe,Partner Network,Mid-Market,Priya Nair,2,2400,0,4800,1538.84,3261.16
+ORD-10137,2026-04-14,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Consumer,Marcus Vance,2,890,0,1780,257.31,1522.69
+ORD-10348,2026-04-14,Enterprise SLA Gold,Enterprise Services,Europe,Marketplace,Mid-Market,Self-Serve,1,2400,14,2064,744.07,1319.93
+ORD-10867,2026-04-14,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Marketplace,SMB,Self-Serve,3,749,0,2247,1372.46,874.54
+ORD-10405,2026-04-15,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Mid-Market,Self-Serve,3,149,0,447,199.5,247.5
+ORD-10710,2026-04-15,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Partner Network,Consumer,Elena Rostova,2,749,0,1498,898.41,599.59
+ORD-10937,2026-04-15,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Maya Lin,5,480,0,2400,486.83,1913.17
+ORD-10469,2026-04-16,ErgoDock USB-C Hub,Accessories,North America,Online Store,Consumer,Self-Serve,4,149,0,596,263.3,332.7
+ORD-10261,2026-04-18,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Marketplace,Consumer,Self-Serve,2,189,0,378,191.29,186.71
+ORD-10124,2026-04-19,VaultSync Team Plan,Cloud & SaaS,Europe,Direct Sales,Enterprise,Elena Rostova,5,480,7,2232,490.8,1741.2
+ORD-10184,2026-04-19,KeyChronos Mechanical Pro,Accessories,Europe,Marketplace,Enterprise,Self-Serve,8,189,0,1512,783.54,728.46
+ORD-10865,2026-04-19,Apex Pro Workstation,Hardware & Devices,Latin America,Online Store,SMB,Self-Serve,2,1899,15,3228.3,2570.46,657.84
+ORD-10640,2026-04-20,"Nova Ultrabook 14""",Hardware & Devices,Europe,Partner Network,SMB,Marcus Vance,3,1299,10,3507.3,2605.81,901.49
+ORD-10201,2026-04-21,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,SMB,Maya Lin,1,950,0,950,268.17,681.83
+ORD-10920,2026-04-21,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,5,480,0,2400,488.27,1911.73
+ORD-10100,2026-04-22,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Consumer,Elena Rostova,2,1299,0,2598,1854.48,743.52
+ORD-10190,2026-04-24,ErgoDock USB-C Hub,Accessories,Europe,Online Store,SMB,Self-Serve,5,149,18,610.9,345.66,265.24
+ORD-10272,2026-04-24,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,SMB,Maya Lin,5,1440,0,7200,1257.59,5942.41
+ORD-10239,2026-04-26,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Priya Nair,1,749,16,629.16,465.57,163.59
+ORD-10013,2026-04-27,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,SMB,Self-Serve,2,1650,5,3135,1295.34,1839.66
+ORD-10944,2026-04-27,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,Consumer,Marcus Vance,6,189,0,1134,599.95,534.05
+ORD-10312,2026-04-28,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,1,1899,7,1766.07,1263.47,502.6
+ORD-10045,2026-04-29,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1299,0,2598,1767.58,830.42
+ORD-10296,2026-05-02,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,3,2400,0,7200,2383.31,4816.69
+ORD-10331,2026-05-02,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Liam O’Connor,8,279,0,2232,1038.74,1193.26
+ORD-10270,2026-05-03,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Liam O’Connor,2,480,0,960,194.5,765.5
+ORD-10374,2026-05-04,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Partner Network,Mid-Market,Priya Nair,2,749,0,1498,898.24,599.76
+ORD-10852,2026-05-04,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Consumer,Elena Rostova,8,149,0,1192,566.46,625.54
+ORD-10825,2026-05-07,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Partner Network,Mid-Market,Carlos Rivera,1,1440,0,1440,249.77,1190.23
+ORD-10385,2026-05-08,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Marketplace,Mid-Market,Self-Serve,3,890,7,2483.1,391.61,2091.49
+ORD-10175,2026-05-10,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Consumer,Self-Serve,9,149,14,1153.26,592.21,561.05
+ORD-10723,2026-05-10,Onboarding & Migration Pack,Enterprise Services,North America,Marketplace,Mid-Market,Self-Serve,5,1650,0,8250,3138.77,5111.23
+ORD-10842,2026-05-11,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,Mid-Market,Maya Lin,2,480,0,960,193.72,766.28
+ORD-10104,2026-05-12,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,1,1299,0,1299,874.57,424.43
+ORD-10720,2026-05-13,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Partner Network,Mid-Market,Liam O’Connor,1,480,0,480,95.1,384.9
+ORD-10579,2026-05-14,Acoustic ANC Headset,Accessories,North America,Direct Sales,Consumer,Elena Rostova,3,279,15,711.45,389.45,322
+ORD-10806,2026-05-14,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Enterprise,Priya Nair,5,189,0,945,482,463
+ORD-10488,2026-05-17,"Nova Ultrabook 14""",Hardware & Devices,North America,Partner Network,Enterprise,Marcus Vance,2,1299,0,2598,1782.09,815.91
+ORD-10586,2026-05-17,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Enterprise,Self-Serve,7,189,0,1323,687.62,635.38
+ORD-10593,2026-05-17,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,1299,0,3897,2675.94,1221.06
+ORD-10824,2026-05-17,"Nova Ultrabook 14""",Hardware & Devices,North America,Marketplace,Enterprise,Self-Serve,1,1299,8,1195.08,890.57,304.51
+ORD-10821,2026-05-20,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,3,1650,7,4603.5,1815.7,2787.8
+ORD-10414,2026-05-21,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Online Store,Mid-Market,Self-Serve,3,1440,12,3801.6,793.85,3007.75
+ORD-10660,2026-05-21,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Partner Network,SMB,Carlos Rivera,2,890,0,1780,275.26,1504.74
+ORD-10871,2026-05-21,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Enterprise,Liam O’Connor,1,749,10,674.1,449.21,224.89
+ORD-10589,2026-05-22,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Consumer,Priya Nair,2,149,6,280.12,139.05,141.07
+ORD-10786,2026-05-22,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,Consumer,Self-Serve,2,2400,0,4800,1492.95,3307.05
+ORD-10212,2026-05-23,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,SMB,Carlos Rivera,5,480,0,2400,476.31,1923.69
+ORD-10556,2026-05-24,Apex Pro Workstation,Hardware & Devices,Europe,Partner Network,SMB,Priya Nair,1,1899,0,1899,1230.34,668.66
+ORD-10467,2026-05-25,Onboarding & Migration Pack,Enterprise Services,Europe,Partner Network,SMB,Carlos Rivera,1,1650,0,1650,628.38,1021.62
+ORD-10468,2026-05-25,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Partner Network,Consumer,Carlos Rivera,2,2400,20,3840,1532.43,2307.57
+ORD-10642,2026-05-26,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,SMB,Elena Rostova,3,1299,0,3897,2646.47,1250.53
+ORD-10292,2026-05-27,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,SMB,Priya Nair,2,1899,0,3798,2411.38,1386.62
+ORD-10396,2026-05-27,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Consumer,Priya Nair,4,480,5,1824,369.45,1454.55
+ORD-10439,2026-05-27,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,11,279,6,2884.86,1521.75,1363.11
+ORD-10521,2026-05-28,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,Mid-Market,Liam O’Connor,5,1440,0,7200,1312.92,5887.08
+ORD-10604,2026-05-28,ErgoDock USB-C Hub,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,3,149,0,447,204.65,242.35
+ORD-10846,2026-05-28,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Partner Network,SMB,Priya Nair,2,189,0,378,185.28,192.72
+ORD-10581,2026-05-29,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Mid-Market,Self-Serve,3,2400,0,7200,2322.17,4877.83
+ORD-10885,2026-05-29,Acoustic ANC Headset,Accessories,Europe,Direct Sales,SMB,Marcus Vance,2,279,16,468.72,265.07,203.65
+ORD-10646,2026-05-30,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,SMB,Self-Serve,8,189,0,1512,774.83,737.17
+ORD-10955,2026-05-30,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,3,480,0,1440,282.92,1157.08
+ORD-10193,2026-05-31,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,3,2400,0,7200,2375.36,4824.64
+ORD-10077,2026-06-02,Enterprise SLA Gold,Enterprise Services,Europe,Direct Sales,Consumer,Priya Nair,3,2400,0,7200,2350.03,4849.97
+ORD-10123,2026-06-02,Security Audit Add-on,Enterprise Services,Asia Pacific,Partner Network,SMB,Marcus Vance,1,950,16,798,276.05,521.95
+ORD-10332,2026-06-02,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Enterprise,Maya Lin,8,189,0,1512,772.79,739.21
+ORD-10196,2026-06-03,Acoustic ANC Headset,Accessories,North America,Online Store,Mid-Market,Self-Serve,5,279,5,1325.25,656.45,668.8
+ORD-10007,2026-06-04,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Enterprise,Self-Serve,5,189,0,945,470.63,474.37
+ORD-10206,2026-06-04,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,1299,9,3546.27,2712.86,833.41
+ORD-10457,2026-06-04,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Enterprise,Marcus Vance,3,950,0,2850,849.47,2000.53
+ORD-10922,2026-06-04,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Mid-Market,Carlos Rivera,3,480,0,1440,285.55,1154.45
+ORD-10017,2026-06-05,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Enterprise,Self-Serve,3,890,0,2670,388.75,2281.25
+ORD-10168,2026-06-05,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Consumer,Liam O’Connor,2,1299,0,2598,1831.51,766.49
+ORD-10186,2026-06-05,KeyChronos Mechanical Pro,Accessories,Europe,Partner Network,Enterprise,Elena Rostova,2,189,0,378,189.93,188.07
+ORD-10433,2026-06-05,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Consumer,Liam O’Connor,4,149,0,596,282.27,313.73
+ORD-10584,2026-06-05,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Mid-Market,Self-Serve,12,189,0,2268,1197.45,1070.55
+ORD-10169,2026-06-06,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Enterprise,Self-Serve,1,189,0,189,93.45,95.55
+ORD-10537,2026-06-06,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,SMB,Self-Serve,3,749,0,2247,1392.17,854.83
+ORD-10080,2026-06-07,DataFlow Analytics Pro,Cloud & SaaS,Europe,Direct Sales,Consumer,Carlos Rivera,2,890,5,1691,276.09,1414.91
+ORD-10653,2026-06-07,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,5,1440,0,7200,1247.44,5952.56
+ORD-10926,2026-06-07,Acoustic ANC Headset,Accessories,Europe,Partner Network,Mid-Market,Maya Lin,6,279,18,1372.68,828.91,543.77
+ORD-10481,2026-06-08,Acoustic ANC Headset,Accessories,North America,Direct Sales,Enterprise,Liam O’Connor,8,279,0,2232,1101.17,1130.83
+ORD-10546,2026-06-08,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Direct Sales,Mid-Market,Maya Lin,1,749,0,749,479.79,269.21
+ORD-10722,2026-06-08,Acoustic ANC Headset,Accessories,Europe,Online Store,Enterprise,Self-Serve,6,279,8,1540.08,786.83,753.25
+ORD-10133,2026-06-10,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Carlos Rivera,5,1440,0,7200,1273.11,5926.89
+ORD-10453,2026-06-10,Acoustic ANC Headset,Accessories,North America,Direct Sales,Enterprise,Carlos Rivera,6,279,0,1674,814.6,859.4
+ORD-10241,2026-06-12,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,1,1650,0,1650,603.89,1046.11
+ORD-10839,2026-06-12,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Mid-Market,Maya Lin,2,950,0,1900,550.25,1349.75
+ORD-10395,2026-06-13,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,6,480,6,2707.2,589.67,2117.53
+ORD-10778,2026-06-13,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Marketplace,Mid-Market,Self-Serve,5,1440,0,7200,1308.54,5891.46
+ORD-10202,2026-06-14,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Enterprise,Self-Serve,1,890,0,890,137.46,752.54
+ORD-10664,2026-06-14,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,2,890,0,1780,275.36,1504.64
+ORD-10685,2026-06-14,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Mid-Market,Self-Serve,4,189,0,756,383.4,372.6
+ORD-10271,2026-06-15,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Online Store,Mid-Market,Self-Serve,4,480,0,1920,389.98,1530.02
+ORD-10763,2026-06-15,Security Audit Add-on,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,1,950,0,950,270.15,679.85
+ORD-10925,2026-06-15,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,5,1440,0,7200,1312.07,5887.93
+ORD-10466,2026-06-16,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,3,749,0,2247,1378.49,868.51
+ORD-10417,2026-06-17,Onboarding & Migration Pack,Enterprise Services,North America,Partner Network,SMB,Carlos Rivera,2,1650,0,3300,1205.35,2094.65
+ORD-10473,2026-06-17,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Elena Rostova,3,749,0,2247,1339.48,907.52
+ORD-10767,2026-06-17,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,SMB,Maya Lin,4,1440,0,5760,1021.39,4738.61
+ORD-10622,2026-06-18,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Direct Sales,Enterprise,Marcus Vance,3,1440,0,4320,801.05,3518.95
+ORD-10910,2026-06-18,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Enterprise,Self-Serve,2,1650,0,3300,1240.75,2059.25
+ORD-10330,2026-06-19,DataFlow Analytics Pro,Cloud & SaaS,North America,Partner Network,Consumer,Maya Lin,3,890,11,2376.3,413.22,1963.08
+ORD-10428,2026-06-19,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,SMB,Marcus Vance,3,2400,0,7200,2353.02,4846.98
+ORD-10062,2026-06-20,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Direct Sales,Mid-Market,Liam O’Connor,1,1440,0,1440,256.13,1183.87
+ORD-10484,2026-06-20,Acoustic ANC Headset,Accessories,Europe,Direct Sales,SMB,Maya Lin,12,279,0,3348,1575.35,1772.65
+ORD-10491,2026-06-20,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Online Store,Mid-Market,Self-Serve,1,1299,19,1052.19,875.1,177.09
+ORD-10134,2026-06-21,Apex Pro Workstation,Hardware & Devices,Latin America,Online Store,SMB,Self-Serve,3,1899,0,5697,3630.97,2066.03
+ORD-10826,2026-06-22,VaultSync Team Plan,Cloud & SaaS,Latin America,Online Store,Consumer,Self-Serve,5,480,0,2400,466.72,1933.28
+ORD-10278,2026-06-23,Security Audit Add-on,Enterprise Services,North America,Online Store,Mid-Market,Self-Serve,1,950,14,817,283.77,533.23
+ORD-10419,2026-06-23,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,1,1650,14,1419,649.13,769.87
+ORD-10117,2026-06-24,Apex Pro Workstation,Hardware & Devices,Europe,Marketplace,Consumer,Self-Serve,1,1899,0,1899,1212.5,686.5
+ORD-10635,2026-06-25,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Partner Network,Mid-Market,Marcus Vance,1,749,0,749,463.43,285.57
+ORD-10905,2026-06-25,DataFlow Analytics Pro,Cloud & SaaS,North America,Marketplace,SMB,Self-Serve,1,890,0,890,131.22,758.78
+ORD-10155,2026-06-26,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Marketplace,SMB,Self-Serve,1,749,0,749,454.07,294.93
+ORD-10387,2026-06-26,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,SMB,Maya Lin,1,1299,6,1221.06,878.98,342.08
+ORD-10310,2026-06-30,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Consumer,Self-Serve,5,950,0,4750,1414.28,3335.72
+ORD-10425,2026-06-30,Acoustic ANC Headset,Accessories,North America,Partner Network,Consumer,Marcus Vance,5,279,0,1395,686.41,708.59
+ORD-10458,2026-06-30,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Consumer,Self-Serve,5,1650,0,8250,3229.4,5020.6
+ORD-10618,2026-06-30,Acoustic ANC Headset,Accessories,North America,Direct Sales,Enterprise,Carlos Rivera,4,279,0,1116,556.89,559.11
+ORD-10149,2026-07-01,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,SMB,Self-Serve,5,1440,0,7200,1299.93,5900.07
+ORD-10148,2026-07-02,ErgoDock USB-C Hub,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,7,149,10,938.7,478.72,459.98
+ORD-10590,2026-07-02,DataFlow Analytics Pro,Cloud & SaaS,Europe,Partner Network,Consumer,Marcus Vance,4,890,0,3560,544.54,3015.46
+ORD-10673,2026-07-02,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,3,1650,0,4950,1822.97,3127.03
+ORD-10470,2026-07-04,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Partner Network,Consumer,Priya Nair,1,1299,17,1078.17,929.78,148.39
+ORD-10684,2026-07-05,VaultSync Team Plan,Cloud & SaaS,North America,Partner Network,Enterprise,Carlos Rivera,1,480,0,480,96.44,383.56
+ORD-10840,2026-07-05,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,SMB,Self-Serve,3,480,0,1440,277.15,1162.85
+ORD-10194,2026-07-06,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Online Store,Mid-Market,Self-Serve,5,1899,0,9495,6479.23,3015.77
+ORD-10836,2026-07-06,KeyChronos Mechanical Pro,Accessories,Latin America,Direct Sales,Enterprise,Priya Nair,8,189,6,1421.28,794.18,627.1
+ORD-10928,2026-07-07,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Marketplace,Mid-Market,Self-Serve,3,1440,0,4320,799.22,3520.78
+ORD-10053,2026-07-09,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,5,890,17,3693.5,658.54,3034.96
+ORD-10667,2026-07-09,"Nova Ultrabook 14""",Hardware & Devices,Europe,Marketplace,SMB,Self-Serve,3,1299,0,3897,2755.56,1141.44
+ORD-10132,2026-07-12,Security Audit Add-on,Enterprise Services,Latin America,Online Store,Enterprise,Self-Serve,2,950,0,1900,562.6,1337.4
+ORD-10213,2026-07-13,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Online Store,Consumer,Self-Serve,8,1440,15,9792,2073.47,7718.53
+ORD-10610,2026-07-13,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Enterprise,Carlos Rivera,4,189,6,710.64,386.02,324.62
+ORD-10715,2026-07-13,Onboarding & Migration Pack,Enterprise Services,North America,Partner Network,Enterprise,Carlos Rivera,2,1650,18,2706,1285.36,1420.64
+ORD-10744,2026-07-14,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Enterprise,Elena Rostova,3,149,0,447,201.39,245.61
+ORD-10688,2026-07-15,Enterprise SLA Gold,Enterprise Services,North America,Online Store,SMB,Self-Serve,2,2400,15,4080,1498.52,2581.48
+ORD-10678,2026-07-16,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Mid-Market,Self-Serve,8,1440,0,11520,1993,9527
+ORD-10242,2026-07-17,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,SMB,Marcus Vance,1,1299,0,1299,869.7,429.3
+ORD-10569,2026-07-17,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Marketplace,Mid-Market,Self-Serve,1,749,10,674.1,478.42,195.68
+ORD-10681,2026-07-17,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,SMB,Self-Serve,2,1440,0,2880,515.31,2364.69
+ORD-10931,2026-07-17,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Direct Sales,Consumer,Carlos Rivera,3,1650,0,4950,1890.37,3059.63
+ORD-10577,2026-07-18,Apex Pro Workstation,Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1899,7,3532.14,2505.46,1026.68
+ORD-10305,2026-07-20,DataFlow Analytics Pro,Cloud & SaaS,Europe,Partner Network,Enterprise,Elena Rostova,2,890,0,1780,274.7,1505.3
+ORD-10540,2026-07-20,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,Mid-Market,Carlos Rivera,8,189,15,1285.2,774.4,510.8
+ORD-10553,2026-07-21,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Direct Sales,Consumer,Liam O’Connor,2,749,0,1498,945.06,552.94
+ORD-10151,2026-07-22,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,2,1650,12,2904,1268.51,1635.49
+ORD-10018,2026-07-24,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,5,950,0,4750,1393.57,3356.43
+ORD-10339,2026-07-26,Apex Pro Workstation,Hardware & Devices,Europe,Partner Network,Mid-Market,Maya Lin,2,1899,8,3494.16,2605.76,888.4
+ORD-10888,2026-07-26,Enterprise SLA Gold,Enterprise Services,Latin America,Online Store,SMB,Self-Serve,3,2400,0,7200,2337.51,4862.49
+ORD-10020,2026-07-27,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Partner Network,Enterprise,Elena Rostova,1,749,11,666.61,447.65,218.96
+ORD-10404,2026-07-27,Security Audit Add-on,Enterprise Services,North America,Online Store,Enterprise,Self-Serve,1,950,10,855,285.86,569.14
+ORD-10091,2026-07-29,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Partner Network,SMB,Carlos Rivera,5,749,0,3745,2248.65,1496.35
+ORD-10592,2026-07-29,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Carlos Rivera,1,1299,11,1156.11,926.82,229.29
+ORD-10751,2026-07-29,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Online Store,Enterprise,Self-Serve,2,1440,0,2880,527.73,2352.27
+ORD-10891,2026-07-29,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,Mid-Market,Elena Rostova,1,1899,0,1899,1237.31,661.69
+ORD-10921,2026-07-29,Onboarding & Migration Pack,Enterprise Services,Latin America,Marketplace,Consumer,Self-Serve,3,1650,0,4950,1877.4,3072.6
+ORD-10126,2026-07-30,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,Consumer,Self-Serve,2,189,17,313.74,194.83,118.91
+ORD-10250,2026-07-30,Security Audit Add-on,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,3,950,19,2308.5,797.55,1510.95
+ORD-10501,2026-07-30,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,5,480,12,2112,475.06,1636.94
+ORD-10795,2026-07-30,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Partner Network,Consumer,Priya Nair,4,1440,0,5760,1071.23,4688.77
+ORD-10216,2026-07-31,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Consumer,Self-Serve,8,149,0,1192,554.83,637.17
+ORD-10940,2026-08-01,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,SMB,Marcus Vance,4,1440,10,5184,1038.45,4145.55
+ORD-10326,2026-08-02,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Enterprise,Carlos Rivera,4,189,12,665.28,382.36,282.92
+ORD-10956,2026-08-03,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,3,749,5,2134.65,1394.08,740.57
+ORD-10171,2026-08-04,Apex Pro Workstation,Hardware & Devices,North America,Marketplace,Mid-Market,Self-Serve,3,1899,10,5127.3,3642.64,1484.66
+ORD-10901,2026-08-04,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Partner Network,Enterprise,Marcus Vance,2,2400,0,4800,1570.61,3229.39
+ORD-10831,2026-08-05,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Mid-Market,Self-Serve,5,189,0,945,489.79,455.21
+ORD-10227,2026-08-06,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Consumer,Maya Lin,2,1899,0,3798,2549.69,1248.31
+ORD-10594,2026-08-06,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,3,950,0,2850,823.4,2026.6
+ORD-10816,2026-08-06,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,SMB,Elena Rostova,2,1899,0,3798,2444.34,1353.66
+ORD-10383,2026-08-07,Enterprise SLA Gold,Enterprise Services,Latin America,Direct Sales,Mid-Market,Carlos Rivera,2,2400,0,4800,1518.75,3281.25
+ORD-10549,2026-08-07,VaultSync Team Plan,Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,2,480,0,960,198.62,761.38
+ORD-10699,2026-08-07,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Enterprise,Self-Serve,5,1650,14,7095,3245.83,3849.17
+ORD-10203,2026-08-08,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Mid-Market,Liam O’Connor,3,1650,18,4059,1830.25,2228.75
+ORD-10739,2026-08-08,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Enterprise,Liam O’Connor,8,149,0,1192,537.9,654.1
+ORD-10198,2026-08-12,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Direct Sales,Mid-Market,Liam O’Connor,5,1440,0,7200,1320.61,5879.39
+ORD-10573,2026-08-12,Thirnax Cloud Suite (Annual),Cloud & SaaS,Latin America,Marketplace,Enterprise,Self-Serve,4,1440,0,5760,1019.28,4740.72
+ORD-10620,2026-08-12,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,1,749,0,749,455.98,293.02
+ORD-10666,2026-08-12,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,Consumer,Marcus Vance,1,890,0,890,129.83,760.17
+ORD-10665,2026-08-14,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,1,1440,0,1440,253.53,1186.47
+ORD-10876,2026-08-14,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,SMB,Self-Serve,1,1899,0,1899,1282.91,616.09
+ORD-10209,2026-08-15,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,5,1440,11,6408,1286.61,5121.39
+ORD-10285,2026-08-15,ErgoDock USB-C Hub,Accessories,North America,Online Store,Mid-Market,Self-Serve,1,149,0,149,65.99,83.01
+ORD-10231,2026-08-16,Enterprise SLA Gold,Enterprise Services,North America,Direct Sales,Consumer,Elena Rostova,1,2400,10,2160,780.68,1379.32
+ORD-10797,2026-08-16,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Consumer,Maya Lin,1,890,0,890,134.83,755.17
+ORD-10208,2026-08-17,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,SMB,Elena Rostova,3,149,0,447,212.48,234.52
+ORD-10498,2026-08-17,ErgoDock USB-C Hub,Accessories,North America,Direct Sales,Mid-Market,Liam O’Connor,11,149,14,1409.54,772.4,637.14
+ORD-10601,2026-08-17,ErgoDock USB-C Hub,Accessories,North America,Marketplace,Consumer,Self-Serve,4,149,0,596,275.42,320.58
+ORD-10008,2026-08-18,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,3,480,0,1440,281.14,1158.86
+ORD-10429,2026-08-20,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,SMB,Priya Nair,2,2400,0,4800,1548.9,3251.1
+ORD-10539,2026-08-20,"Nova Ultrabook 14""",Hardware & Devices,North America,Direct Sales,Enterprise,Liam O’Connor,2,1299,0,2598,1784.08,813.92
+ORD-10595,2026-08-20,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,SMB,Maya Lin,5,480,0,2400,464.63,1935.37
+ORD-10813,2026-08-21,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Mid-Market,Self-Serve,2,2400,0,4800,1596.25,3203.75
+ORD-10583,2026-08-22,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Mid-Market,Elena Rostova,2,2400,0,4800,1525.75,3274.25
+ORD-10633,2026-08-22,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,Mid-Market,Self-Serve,4,1440,0,5760,1005.81,4754.19
+ORD-10918,2026-08-22,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Consumer,Marcus Vance,2,1650,0,3300,1209.16,2090.84
+ORD-10113,2026-08-23,KeyChronos Mechanical Pro,Accessories,Latin America,Direct Sales,SMB,Maya Lin,1,189,0,189,99.94,89.06
+ORD-10420,2026-08-23,ErgoDock USB-C Hub,Accessories,North America,Online Store,Enterprise,Self-Serve,1,149,0,149,69,80
+ORD-10421,2026-08-23,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Enterprise,Liam O’Connor,1,950,0,950,279.93,670.07
+ORD-10787,2026-08-24,Acoustic ANC Headset,Accessories,Europe,Marketplace,SMB,Self-Serve,3,279,0,837,385.71,451.29
+ORD-10796,2026-08-24,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Online Store,Mid-Market,Self-Serve,3,1650,10,4455,1827.09,2627.91
+ORD-10127,2026-08-25,Security Audit Add-on,Enterprise Services,Latin America,Online Store,Consumer,Self-Serve,1,950,0,950,280.71,669.29
+ORD-10903,2026-08-25,DataFlow Analytics Pro,Cloud & SaaS,North America,Direct Sales,Mid-Market,Marcus Vance,8,890,0,7120,1092.43,6027.57
+ORD-10199,2026-08-26,Apex Pro Workstation,Hardware & Devices,North America,Partner Network,Enterprise,Liam O’Connor,1,1899,20,1519.2,1277.25,241.95
+ORD-10256,2026-08-26,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,Mid-Market,Self-Serve,1,890,0,890,135.64,754.36
+ORD-10849,2026-08-26,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Consumer,Self-Serve,6,149,9,813.54,422.38,391.16
+ORD-10029,2026-08-27,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,5,1299,0,6495,4475.29,2019.71
+ORD-10293,2026-08-27,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Mid-Market,Self-Serve,2,1650,0,3300,1217.65,2082.35
+ORD-10942,2026-08-27,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Mid-Market,Elena Rostova,3,1899,0,5697,3747.38,1949.62
+ORD-10147,2026-08-28,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,SMB,Carlos Rivera,1,1899,0,1899,1301.65,597.35
+ORD-10605,2026-08-28,VaultSync Team Plan,Cloud & SaaS,Europe,Partner Network,SMB,Priya Nair,6,480,6,2707.2,575.21,2131.99
+ORD-10694,2026-08-28,Onboarding & Migration Pack,Enterprise Services,Latin America,Online Store,Consumer,Self-Serve,1,1650,0,1650,620.25,1029.75
+ORD-10094,2026-08-29,Onboarding & Migration Pack,Enterprise Services,Asia Pacific,Direct Sales,Enterprise,Marcus Vance,3,1650,0,4950,1864.33,3085.67
+ORD-10671,2026-08-29,Security Audit Add-on,Enterprise Services,North America,Online Store,Consumer,Self-Serve,2,950,10,1710,535.53,1174.47
+ORD-10719,2026-08-30,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Maya Lin,3,480,7,1339.2,284.33,1054.87
+ORD-10380,2026-08-31,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Mid-Market,Self-Serve,3,149,0,447,203.55,243.45
+ORD-10524,2026-08-31,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,Mid-Market,Maya Lin,1,2400,0,2400,755.11,1644.89
+ORD-10724,2026-08-31,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,SMB,Maya Lin,1,1650,16,1386,620.87,765.13
+ORD-10220,2026-09-01,Enterprise SLA Gold,Enterprise Services,North America,Marketplace,SMB,Self-Serve,1,2400,0,2400,747.08,1652.92
+ORD-10670,2026-09-01,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Consumer,Self-Serve,5,189,0,945,474.77,470.23
+ORD-10064,2026-09-02,Acoustic ANC Headset,Accessories,North America,Marketplace,SMB,Self-Serve,8,279,9,2031.12,1066.76,964.36
+ORD-10564,2026-09-03,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,189,14,325.08,196.73,128.35
+ORD-10431,2026-09-04,Acoustic ANC Headset,Accessories,North America,Online Store,Enterprise,Self-Serve,3,279,0,837,393.54,443.46
+ORD-10039,2026-09-05,KeyChronos Mechanical Pro,Accessories,Latin America,Online Store,Mid-Market,Self-Serve,2,189,7,351.54,193.79,157.75
+ORD-10253,2026-09-05,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Elena Rostova,12,279,0,3348,1577.41,1770.59
+ORD-10432,2026-09-07,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Mid-Market,Liam O’Connor,3,1650,0,4950,1885.22,3064.78
+ORD-10731,2026-09-07,Apex Pro Workstation,Hardware & Devices,Europe,Partner Network,SMB,Maya Lin,3,1899,0,5697,3809.21,1887.79
+ORD-10092,2026-09-09,Security Audit Add-on,Enterprise Services,Asia Pacific,Direct Sales,Mid-Market,Priya Nair,1,950,20,760,270.96,489.04
+ORD-10677,2026-09-09,ErgoDock USB-C Hub,Accessories,Europe,Online Store,SMB,Self-Serve,3,149,0,447,206.3,240.7
+ORD-10413,2026-09-11,"Nova Ultrabook 14""",Hardware & Devices,Europe,Online Store,Consumer,Self-Serve,2,1299,0,2598,1821.29,776.71
+ORD-10957,2026-09-11,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Consumer,Self-Serve,1,1440,0,1440,258.85,1181.15
+ORD-10832,2026-09-13,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Mid-Market,Self-Serve,3,2400,9,6552,2385.69,4166.31
+ORD-10381,2026-09-14,ErgoDock USB-C Hub,Accessories,Asia Pacific,Direct Sales,Mid-Market,Elena Rostova,2,149,0,298,136.27,161.73
+ORD-10245,2026-09-15,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Marcus Vance,3,1899,6,5355.18,3683.17,1672.01
+ORD-10258,2026-09-16,Acoustic ANC Headset,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,5,279,0,1395,665.31,729.69
+ORD-10659,2026-09-16,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Mid-Market,Self-Serve,3,749,0,2247,1429.57,817.43
+ORD-10669,2026-09-16,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Mid-Market,Carlos Rivera,3,1650,19,4009.5,1833.02,2176.48
+ORD-10189,2026-09-17,DataFlow Analytics Pro,Cloud & SaaS,North America,Marketplace,SMB,Self-Serve,3,890,7,2483.1,400.23,2082.87
+ORD-10335,2026-09-17,Thirnax Cloud Suite (Annual),Cloud & SaaS,Europe,Online Store,Consumer,Self-Serve,4,1440,0,5760,1052.44,4707.56
+ORD-10362,2026-09-17,Security Audit Add-on,Enterprise Services,Europe,Direct Sales,Mid-Market,Elena Rostova,1,950,0,950,270.98,679.02
+ORD-10465,2026-09-17,VaultSync Team Plan,Cloud & SaaS,Latin America,Partner Network,SMB,Elena Rostova,3,480,10,1296,279.63,1016.37
+ORD-10758,2026-09-17,Enterprise SLA Gold,Enterprise Services,Europe,Partner Network,SMB,Liam O’Connor,2,2400,0,4800,1504.79,3295.21
+ORD-10527,2026-09-19,Security Audit Add-on,Enterprise Services,North America,Direct Sales,SMB,Priya Nair,1,950,0,950,277.56,672.44
+ORD-10262,2026-09-22,DataFlow Analytics Pro,Cloud & SaaS,North America,Partner Network,Consumer,Liam O’Connor,1,890,18,729.8,134.01,595.79
+ORD-10868,2026-09-22,Apex Pro Workstation,Hardware & Devices,North America,Marketplace,Enterprise,Self-Serve,3,1899,0,5697,3829.55,1867.45
+ORD-10892,2026-09-22,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,3,2400,0,7200,2320.41,4879.59
+ORD-10314,2026-09-24,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,SMB,Self-Serve,8,1440,10,10368,2078.92,8289.08
+ORD-10886,2026-09-24,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Consumer,Self-Serve,6,189,10,1020.6,597.74,422.86
+ORD-10371,2026-09-26,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,Mid-Market,Maya Lin,2,749,0,1498,931.48,566.52
+ORD-10917,2026-09-27,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,2,2400,10,4320,1529.96,2790.04
+ORD-10269,2026-09-28,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Partner Network,SMB,Maya Lin,2,749,0,1498,914.1,583.9
+ORD-10342,2026-09-28,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Consumer,Elena Rostova,6,189,0,1134,581.67,552.33
+ORD-10505,2026-09-28,DataFlow Analytics Pro,Cloud & SaaS,Europe,Online Store,SMB,Self-Serve,5,890,0,4450,666.04,3783.96
+ORD-10200,2026-09-29,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Enterprise,Carlos Rivera,11,189,0,2079,1066.89,1012.11
+ORD-10697,2026-09-29,KeyChronos Mechanical Pro,Accessories,North America,Online Store,Enterprise,Self-Serve,8,189,0,1512,754.95,757.05
+ORD-10939,2026-09-29,VaultSync Team Plan,Cloud & SaaS,Europe,Direct Sales,Enterprise,Elena Rostova,2,480,0,960,198.28,761.72
+ORD-10089,2026-10-01,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,Consumer,Self-Serve,1,749,0,749,459.6,289.4
+ORD-10214,2026-10-01,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,1,749,8,689.08,465.17,223.91
+ORD-10412,2026-10-03,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,SMB,Maya Lin,12,149,8,1644.96,834.04,810.92
+ORD-10551,2026-10-03,Security Audit Add-on,Enterprise Services,North America,Online Store,Consumer,Self-Serve,2,950,0,1900,544.34,1355.66
+ORD-10887,2026-10-04,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Enterprise,Self-Serve,3,950,0,2850,811.12,2038.88
+ORD-10315,2026-10-05,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Direct Sales,Consumer,Marcus Vance,5,189,0,945,498.35,446.65
+ORD-10598,2026-10-06,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Direct Sales,Mid-Market,Carlos Rivera,2,749,0,1498,897.06,600.94
+ORD-10070,2026-10-07,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,4,480,16,1612.8,391.08,1221.72
+ORD-10945,2026-10-07,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Marketplace,SMB,Self-Serve,8,480,13,3340.8,773.14,2567.66
+ORD-10021,2026-10-08,Security Audit Add-on,Enterprise Services,Asia Pacific,Partner Network,Mid-Market,Marcus Vance,3,950,0,2850,855.77,1994.23
+ORD-10177,2026-10-08,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,6,1440,12,7603.2,1604.46,5998.74
+ORD-10893,2026-10-08,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,Consumer,Marcus Vance,4,890,19,2883.6,525.95,2357.65
+ORD-10093,2026-10-10,Acoustic ANC Headset,Accessories,Latin America,Marketplace,Enterprise,Self-Serve,6,279,9,1523.34,807.25,716.09
+ORD-10916,2026-10-10,Acoustic ANC Headset,Accessories,North America,Direct Sales,SMB,Liam O’Connor,6,279,0,1674,793.81,880.19
+ORD-10254,2026-10-12,Security Audit Add-on,Enterprise Services,Europe,Online Store,Enterprise,Self-Serve,3,950,0,2850,843.99,2006.01
+ORD-10547,2026-10-14,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Partner Network,Consumer,Elena Rostova,2,749,0,1498,960.09,537.91
+ORD-10791,2026-10-14,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,2,2400,0,4800,1563.77,3236.23
+ORD-10809,2026-10-15,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Enterprise,Priya Nair,3,149,0,447,203.31,243.69
+ORD-10753,2026-10-16,KeyChronos Mechanical Pro,Accessories,Europe,Online Store,SMB,Self-Serve,12,189,0,2268,1157.08,1110.92
+ORD-10761,2026-10-16,Apex Pro Workstation,Hardware & Devices,North America,Online Store,SMB,Self-Serve,2,1899,15,3228.3,2444.54,783.76
+ORD-10571,2026-10-19,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,SMB,Marcus Vance,8,189,0,1512,787.31,724.69
+ORD-10655,2026-10-20,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,2,1299,9,2364.18,1724.21,639.97
+ORD-10051,2026-10-25,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,Mid-Market,Carlos Rivera,2,1899,19,3076.38,2489.03,587.35
+ORD-10480,2026-10-26,Security Audit Add-on,Enterprise Services,Asia Pacific,Online Store,Consumer,Self-Serve,3,950,19,2308.5,805.36,1503.14
+ORD-10648,2026-10-26,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,SMB,Liam O’Connor,2,1650,0,3300,1239.84,2060.16
+ORD-10138,2026-10-27,Acoustic ANC Headset,Accessories,North America,Partner Network,Enterprise,Priya Nair,11,279,16,2577.96,1505.15,1072.81
+ORD-10319,2026-10-27,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Consumer,Elena Rostova,5,480,0,2400,461.15,1938.85
+ORD-10197,2026-10-28,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,5,890,0,4450,651.01,3798.99
+ORD-10357,2026-10-28,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Direct Sales,Consumer,Carlos Rivera,5,2400,0,12000,3953.22,8046.78
+ORD-10247,2026-10-29,Acoustic ANC Headset,Accessories,North America,Marketplace,Mid-Market,Self-Serve,6,279,15,1422.9,808.62,614.28
+ORD-10726,2026-10-29,Enterprise SLA Gold,Enterprise Services,Europe,Direct Sales,Consumer,Carlos Rivera,2,2400,7,4464,1498.32,2965.68
+ORD-10358,2026-10-30,Onboarding & Migration Pack,Enterprise Services,Europe,Online Store,Consumer,Self-Serve,2,1650,7,3069,1212.47,1856.53
+ORD-10743,2026-10-30,VaultSync Team Plan,Cloud & SaaS,Latin America,Direct Sales,Consumer,Elena Rostova,5,480,0,2400,462.6,1937.4
+ORD-10638,2026-11-03,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Mid-Market,Elena Rostova,1,480,0,480,97.26,382.74
+ORD-10012,2026-11-04,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,Enterprise,Self-Serve,3,890,0,2670,397.78,2272.22
+ORD-10313,2026-11-04,Security Audit Add-on,Enterprise Services,North America,Direct Sales,Enterprise,Priya Nair,3,950,0,2850,853.91,1996.09
+ORD-10102,2026-11-06,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Marketplace,SMB,Self-Serve,6,890,0,5340,803.56,4536.44
+ORD-10835,2026-11-06,Apex Pro Workstation,Hardware & Devices,Latin America,Direct Sales,SMB,Carlos Rivera,2,1899,0,3798,2539.13,1258.87
+ORD-10559,2026-11-07,Enterprise SLA Gold,Enterprise Services,Latin America,Online Store,Consumer,Self-Serve,2,2400,0,4800,1536.97,3263.03
+ORD-10674,2026-11-07,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Marketplace,SMB,Self-Serve,3,749,0,2247,1430.61,816.39
+ORD-10143,2026-11-08,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Online Store,SMB,Self-Serve,2,749,0,1498,916.26,581.74
+ORD-10251,2026-11-08,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Partner Network,Enterprise,Elena Rostova,4,890,0,3560,547.01,3012.99
+ORD-10042,2026-11-09,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Consumer,Priya Nair,1,1899,0,1899,1270.34,628.66
+ORD-10303,2026-11-10,"Pulse Studio Monitor 32""",Hardware & Devices,Europe,Marketplace,Consumer,Self-Serve,3,749,10,2022.3,1379.89,642.41
+ORD-10304,2026-11-10,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,1,749,14,644.14,481.15,162.99
+ORD-10502,2026-11-11,Apex Pro Workstation,Hardware & Devices,Europe,Marketplace,Enterprise,Self-Serve,2,1899,0,3798,2479.76,1318.24
+ORD-10746,2026-11-11,"Nova Ultrabook 14""",Hardware & Devices,North America,Marketplace,Enterprise,Self-Serve,5,1299,0,6495,4411.4,2083.6
+ORD-10009,2026-11-12,"Pulse Studio Monitor 32""",Hardware & Devices,North America,Online Store,Enterprise,Self-Serve,3,749,0,2247,1412.35,834.65
+ORD-10142,2026-11-12,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,Mid-Market,Self-Serve,3,749,17,1865.01,1345.64,519.37
+ORD-10591,2026-11-12,Thirnax Cloud Suite (Annual),Cloud & SaaS,Asia Pacific,Online Store,SMB,Self-Serve,3,1440,0,4320,774.59,3545.41
+ORD-10857,2026-11-12,Apex Pro Workstation,Hardware & Devices,Asia Pacific,Direct Sales,Mid-Market,Carlos Rivera,2,1899,0,3798,2453.64,1344.36
+ORD-10494,2026-11-13,"Nova Ultrabook 14""",Hardware & Devices,Latin America,Online Store,Enterprise,Self-Serve,2,1299,0,2598,1822.52,775.48
+ORD-10518,2026-11-13,Onboarding & Migration Pack,Enterprise Services,North America,Online Store,Consumer,Self-Serve,3,1650,0,4950,1857.69,3092.31
+ORD-10641,2026-11-14,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Direct Sales,Enterprise,Marcus Vance,2,1299,0,2598,1786.13,811.87
+ORD-10353,2026-11-15,ErgoDock USB-C Hub,Accessories,Latin America,Online Store,SMB,Self-Serve,4,149,0,596,264.43,331.57
+ORD-10543,2026-11-15,Enterprise SLA Gold,Enterprise Services,North America,Partner Network,SMB,Maya Lin,1,2400,0,2400,777.32,1622.68
+ORD-10495,2026-11-16,Enterprise SLA Gold,Enterprise Services,North America,Online Store,Consumer,Self-Serve,3,2400,0,7200,2394.87,4805.13
+ORD-10915,2026-11-17,ErgoDock USB-C Hub,Accessories,Asia Pacific,Marketplace,Enterprise,Self-Serve,6,149,0,894,397.86,496.14
+ORD-10182,2026-11-18,DataFlow Analytics Pro,Cloud & SaaS,Latin America,Partner Network,Consumer,Marcus Vance,2,890,13,1548.6,269.3,1279.3
+ORD-10308,2026-11-18,KeyChronos Mechanical Pro,Accessories,Asia Pacific,Online Store,Enterprise,Self-Serve,2,189,0,378,193.83,184.17
+ORD-10455,2026-11-18,Onboarding & Migration Pack,Enterprise Services,North America,Direct Sales,Enterprise,Priya Nair,2,1650,0,3300,1246.48,2053.52
+ORD-10841,2026-11-19,VaultSync Team Plan,Cloud & SaaS,North America,Direct Sales,Enterprise,Elena Rostova,2,480,0,960,199.15,760.85
+ORD-10065,2026-11-20,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,Enterprise,Carlos Rivera,1,1899,0,1899,1226.62,672.38
+ORD-10010,2026-11-21,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,Consumer,Self-Serve,1,1299,0,1299,922.01,376.99
+ORD-10249,2026-11-21,Apex Pro Workstation,Hardware & Devices,Europe,Online Store,Mid-Market,Self-Serve,3,1899,0,5697,3885.75,1811.25
+ORD-10345,2026-11-22,DataFlow Analytics Pro,Cloud & SaaS,Europe,Partner Network,Mid-Market,Elena Rostova,8,890,12,6265.6,1083.89,5181.71
+ORD-10661,2026-11-23,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Enterprise,Self-Serve,7,149,15,886.55,492.37,394.18
+ORD-10938,2026-11-24,ErgoDock USB-C Hub,Accessories,Europe,Direct Sales,Consumer,Priya Nair,5,149,0,745,334.01,410.99
+ORD-10687,2026-11-26,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,Mid-Market,Liam O’Connor,1,890,0,890,135.63,754.37
+ORD-10765,2026-11-27,Acoustic ANC Headset,Accessories,North America,Partner Network,SMB,Liam O’Connor,5,279,13,1213.65,672.7,540.95
+ORD-10349,2026-11-28,Acoustic ANC Headset,Accessories,Latin America,Direct Sales,SMB,Liam O’Connor,5,279,0,1395,693.94,701.06
+ORD-10487,2026-11-28,"Pulse Studio Monitor 32""",Hardware & Devices,Latin America,Direct Sales,Consumer,Liam O’Connor,3,749,10,2022.3,1393.7,628.6
+ORD-10552,2026-11-28,Apex Pro Workstation,Hardware & Devices,North America,Direct Sales,SMB,Carlos Rivera,2,1899,0,3798,2538.57,1259.43
+ORD-10016,2026-11-29,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,5,1299,0,6495,4585.19,1909.81
+ORD-10771,2026-11-29,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Online Store,Mid-Market,Self-Serve,2,890,0,1780,260.58,1519.42
+ORD-10919,2026-11-30,Enterprise SLA Gold,Enterprise Services,Asia Pacific,Online Store,SMB,Self-Serve,3,2400,0,7200,2262.33,4937.67
+ORD-10105,2026-12-01,DataFlow Analytics Pro,Cloud & SaaS,North America,Online Store,SMB,Self-Serve,3,890,0,2670,414.62,2255.38
+ORD-10454,2026-12-01,"Pulse Studio Monitor 32""",Hardware & Devices,Asia Pacific,Online Store,Enterprise,Self-Serve,3,749,18,1842.54,1408.45,434.09
+ORD-10927,2026-12-04,"Nova Ultrabook 14""",Hardware & Devices,Europe,Direct Sales,Enterprise,Maya Lin,3,1299,18,3195.54,2595.8,599.74
+ORD-10737,2026-12-05,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,SMB,Self-Serve,2,1440,0,2880,518.44,2361.56
+ORD-10515,2026-12-06,VaultSync Team Plan,Cloud & SaaS,Asia Pacific,Direct Sales,Enterprise,Liam O’Connor,4,480,16,1612.8,388.04,1224.76
+ORD-10114,2026-12-07,KeyChronos Mechanical Pro,Accessories,North America,Partner Network,Mid-Market,Carlos Rivera,11,189,0,2079,1070.44,1008.56
+ORD-10260,2026-12-08,ErgoDock USB-C Hub,Accessories,Europe,Online Store,Enterprise,Self-Serve,3,149,0,447,200.58,246.42
+ORD-10341,2026-12-08,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Direct Sales,Consumer,Liam O’Connor,1,890,0,890,134.36,755.64
+ORD-10808,2026-12-08,"Nova Ultrabook 14""",Hardware & Devices,North America,Online Store,SMB,Self-Serve,2,1299,13,2260.26,1725.89,534.37
+ORD-10015,2026-12-09,Security Audit Add-on,Enterprise Services,North America,Online Store,SMB,Self-Serve,3,950,0,2850,856.3,1993.7
+ORD-10084,2026-12-09,Acoustic ANC Headset,Accessories,Asia Pacific,Partner Network,Mid-Market,Liam O’Connor,4,279,0,1116,525.07,590.93
+ORD-10121,2026-12-09,VaultSync Team Plan,Cloud & SaaS,North America,Online Store,SMB,Self-Serve,5,480,20,1920,481.11,1438.89
+ORD-10654,2026-12-09,Enterprise SLA Gold,Enterprise Services,Europe,Direct Sales,Enterprise,Elena Rostova,2,2400,18,3936,1517.97,2418.03
+ORD-10837,2026-12-09,Security Audit Add-on,Enterprise Services,Latin America,Partner Network,Mid-Market,Elena Rostova,2,950,0,1900,571.79,1328.21
+ORD-10672,2026-12-10,Thirnax Cloud Suite (Annual),Cloud & SaaS,North America,Marketplace,Consumer,Self-Serve,1,1440,0,1440,253.67,1186.33
+ORD-10393,2026-12-12,DataFlow Analytics Pro,Cloud & SaaS,Asia Pacific,Partner Network,SMB,Priya Nair,5,890,13,3871.5,656.28,3215.22
+ORD-10804,2026-12-13,Security Audit Add-on,Enterprise Services,North America,Partner Network,Consumer,Priya Nair,3,950,12,2508,842.12,1665.88
+ORD-10879,2026-12-13,Onboarding & Migration Pack,Enterprise Services,Europe,Direct Sales,Mid-Market,Marcus Vance,5,1650,0,8250,3115.37,5134.63
+ORD-10369,2026-12-14,"Nova Ultrabook 14""",Hardware & Devices,Asia Pacific,Online Store,SMB,Self-Serve,2,1299,0,2598,1815.48,782.52
+ORD-10951,2026-12-14,KeyChronos Mechanical Pro,Accessories,Europe,Direct Sales,Consumer,Liam O’Connor,7,189,0,1323,688.18,634.82
